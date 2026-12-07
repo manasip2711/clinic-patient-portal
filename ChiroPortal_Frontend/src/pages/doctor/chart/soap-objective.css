@@ -1,0 +1,46 @@
+.soap-measures {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  color: #18354e;
+}
+
+.soap-measures caption {
+  text-align: left;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: .55rem;
+}
+
+.soap-measures th,
+.soap-measures td {
+  text-align: left;
+  overflow-wrap: anywhere;
+  padding: .4rem .55rem;
+  border-bottom: 1px solid #c7d3de;
+}
+
+.soap-measures thead th {
+  background: #eef3f7;
+}
+
+.soap-measures th small {
+  display: block;
+}
+
+.soap-measures td input,
+.soap-measures td select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid #788b9c;
+  border-radius: .4rem;
+  padding: .35rem .5rem;
+  color: inherit;
+  background: white;
+}
+
+.soap-measures td :is(input, select):focus-visible {
+  outline: 3px solid #336fa5;
+  outline-offset: 2px;
+}

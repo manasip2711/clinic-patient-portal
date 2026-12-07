@@ -1,0 +1,460 @@
+/* Fixed single-page shell. Colors, font, spacing, and radii come from the supplied
+   UI guide. Smaller spacing is deliberate in the compact viewport variant. */
+html, body, #root { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { min-width: 0; background: var(--surface); }
+button, a, input, select { -webkit-tap-highlight-color: transparent; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+a, p, dd, address { overflow-wrap: anywhere; }
+label { display: flex; flex-direction: column; gap: 8px; color: var(--navy-800); font-size: 15px; font-weight: 600; }
+.site-layout {
+  --edge: clamp(16px, 2vw, 32px);
+  --header-padding: 12px;
+  --edge-top: max(var(--edge), env(safe-area-inset-top));
+  --edge-bottom: max(var(--edge), env(safe-area-inset-bottom));
+  --edge-left: max(var(--edge), env(safe-area-inset-left));
+  --edge-right: max(var(--edge), env(safe-area-inset-right));
+  --section-gap: 12px;
+  --header-height: 76px;
+  --footer-height: 124px;
+  height: 100vh; height: 100dvh; position: relative; overflow: hidden;
+}
+.site-header, .site-footer {
+  position: fixed; left: 0; right: 0;
+  z-index: 20; border-radius: 0; overflow: hidden;
+}
+.site-header { top: 0; background: white; border-bottom: 1px solid var(--border); }
+.site-header > .container-page {
+  width: auto; max-width: none; margin-inline: 0;
+  padding-inline: var(--edge-left) var(--edge-right);
+  padding-top: calc(var(--header-padding) + env(safe-area-inset-top));
+}
+.site-footer > .container-page { padding-bottom: env(safe-area-inset-bottom); }
+.header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 16px; padding-block: 12px; }
+.site-brand { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; width: fit-content; color: var(--navy-800); font-size: 22px; font-weight: 700; line-height: 1.3; }
+.site-brand img { flex-shrink: 0; width: 54px; height: 54px; object-fit: contain; }
+.header-actions { display: flex; align-items: center; gap: 16px; }
+.header-book { white-space: nowrap; }
+.header-sign-in { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; color: var(--navy-800); font-weight: 600; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.menu-toggle { display: grid; place-items: center; width: 44px; height: 44px; color: var(--navy-800); border: 1px solid var(--border-strong); border-radius: var(--radius-nav); }
+.site-main {
+  position: absolute; top: calc(var(--header-height) + var(--section-gap));
+  bottom: calc(var(--footer-height) + var(--section-gap));
+  left: var(--edge-left); right: var(--edge-right);
+  width: auto; max-width: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; min-height: 0;
+}
+/* Normal document flow: the left navigation uses neither sticky nor fixed. */
+.navigation-column { display: none; min-height: 0; padding: 4px; overflow-x: hidden; overflow-y: auto; }
+.sidebar-navigation { display: flex; flex-direction: column; gap: 4px; }
+.navigation-link { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 12px; border-radius: var(--radius-nav); color: var(--text-2); font-size: 18px; font-weight: 600; line-height: 26px; }
+.navigation-link svg { flex-shrink: 0; }
+.navigation-link:hover { background: var(--surface-2); }
+.navigation-link.is-active { background: var(--navy-800); color: white; font-weight: 700; }
+/* Short laptop screens: a slightly tighter menu so all public links (incl. Services) fit without hiding the last ones */
+/* Left menu on laptops/desktops: its 10 items (with "New Patients") always fit between the header and the footer.
+   Each item takes a tenth of the room left over (100dvh minus header, footer and gaps), at most 48px, at least 30px. */
+@media (min-width: 1024px) { .public-nav-group .navigation-link { min-height: 0; height: clamp(26px, calc((100dvh - 235px) / 11 - 4px), 48px); padding-block: 0; line-height: 22px; font-size: clamp(15px, 2.6dvh, 18px); } }
+.staff-link { display: inline-flex; min-height: 44px; align-items: center; font-size: 14px; color: var(--navy-800); text-decoration: underline; margin-top: 8px; }
+.page-content { height: 100%; min-width: 0; min-height: 0; overflow: hidden; container-type: size; container-name: page-space; }
+/* Longer content uses visible Previous/Next controls inside the fixed viewport.
+   The separately routed sign-up implementation remains unchanged. */
+.view-home { overflow: hidden; container-type: size; container-name: home-space; }
+.page-content:focus { outline: none; }
+.page-content:focus-visible { outline: 2px solid var(--navy-800); outline-offset: 2px; }
+.skip-link { position: fixed; top: var(--edge-top); left: calc(var(--edge-left) + 8px); z-index: 100; transform: translateY(-200%); padding: 12px 20px; background: white; color: var(--navy-800); border: 2px solid var(--navy-800); border-radius: 8px; }
+.skip-link:focus { transform: translateY(0); }
+.home-view { height: 100%; min-height: 0; display: flex; flex-direction: column; gap: 8px; overflow: hidden; }
+.home-switch { display: none; flex-shrink: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 2px; }
+.home-switch button { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border: 1px solid var(--border-strong); border-radius: var(--radius-button); background: white; color: var(--navy-800); font-size: 14px; font-weight: 600; }
+.home-switch button[aria-pressed="true"] { background: var(--navy-800); border-color: var(--navy-800); color: white; }
+.home-contents { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 16px; overflow: hidden; }
+.doctor-overview { min-height: 0; min-width: 0; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 20px; padding: 20px; border: 1px solid var(--border); border-radius: var(--radius-panel); background: white; overflow: hidden; }
+.doctor-photo { min-height: 0; overflow: hidden; border-radius: var(--radius-card); background: var(--surface); }
+.doctor-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 0% 20%; }
+.doctor-introduction { display: flex; flex-direction: column; justify-content: center; gap: 12px; min-height: 0; min-width: 0; }
+.doctor-title h2 { color: var(--red-600); font-size: 13px; font-weight: 600; line-height: 18px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+.doctor-title h1 { font-size: clamp(28px, 2.7vw, 36px); font-weight: 700; line-height: 1.15; }
+/* "D.C., M.A." smaller than the name, and never split over two lines */
+.doctor-degrees { display: inline; margin-top: 0; font-size: .62em; font-weight: 700; line-height: 1.25; white-space: nowrap; }
+/* With a mouse (computers) the contact rows can be tighter; touch screens keep the larger tap size */
+@media (pointer: fine) { .doctor-contact a { min-height: 28px; } }
+.doctor-credentials { margin-top: 8px; color: var(--text-2); font-size: 15px; line-height: 22px; }
+.doctor-details { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
+.doctor-contact { width: 100%; font-size: 15px; line-height: 22px; }
+.doctor-contact > div { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-items: center; gap: 12px; }
+.doctor-contact dt { color: var(--muted); font-weight: 600; }
+.doctor-contact dd { margin: 0; color: var(--navy-800); font-weight: 700; }
+.doctor-contact a { display: inline-flex; align-items: center; min-height: 44px; }
+.doctor-contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.doctor-fax { min-height: 28px; }
+.doctor-bio { min-height: 44px; padding-inline: 16px; }
+/* "Welcome to the Office": just a button under the doctor's details; pressing it opens the video large in a pop-up */
+.office-video { flex: none; }
+/* "Read full bio" and "Welcome to the Office" are the same width, one above the other (laptops and larger) */
+@media (min-width: 1024px) { .doctor-introduction .doctor-bio, .doctor-introduction .office-video-button { width: 240px; max-width: 100%; justify-content: center; } }
+.office-video-button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.office-video-popup { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(15, 39, 71, .75); }
+.office-video-popup-box { width: min(1100px, 100%, calc((100dvh - 120px) * 16 / 9)); display: flex; flex-direction: column; gap: 10px; }
+.office-video-popup-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: white; }
+.office-video-popup-head h2 { color: white; font-size: 22px; font-weight: 700; }
+.office-video-close { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 0 18px; border: 0; border-radius: var(--radius-button); background: white; color: var(--navy-800); font-size: 17px; font-weight: 700; cursor: pointer; }
+.office-video-player { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-card); overflow: hidden; background: black; }
+.office-video-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* (the video button sits under "Read full bio"; the details keep their normal size) */
+.doctor-introduction:has(.office-video) { gap: 9px; }
+.doctor-introduction:has(.office-video) .doctor-title h1 { font-size: clamp(26px, 2.4vw, 34px); }
+.doctor-introduction:has(.office-video) .doctor-title h2 { margin-bottom: 4px; }
+.bio-short { display: none; }
+.home-clinic { min-width: 0; min-height: 0; }
+.clinic-map { min-height: 0; overflow: hidden; user-select: none; -webkit-user-select: none; display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius-panel); background: var(--surface-2); }
+.home-clinic .clinic-map { height: 100%; }
+.clinic-map iframe { display: block; width: 100%; height: 180px; min-height: 0; border: 0; background: var(--surface-2); pointer-events: none; }
+.home-clinic .clinic-map iframe { flex: 1; height: 100%; }
+.map-caption { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px; background: white; font-size: 13px; line-height: 20px; flex-shrink: 0; }
+.map-address { display: flex; align-items: flex-start; gap: 8px; color: var(--navy-800); font-weight: 700; }
+.map-address svg { flex-shrink: 0; margin-top: 2px; }
+.map-city { font-weight: 600; }
+.map-label { display: block; color: var(--muted); font-size: 12px; font-weight: 600; }
+.map-fax { display: none; font-size: 12px; font-weight: 400; }
+.directions-link { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-button); color: var(--navy-800); font-weight: 700; white-space: nowrap; }
+.directions-link:hover { background: var(--surface-2); }
+.home-first-visit { grid-column: 1 / -1; min-height: 0; }
+.first-visit { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px; align-items: center; padding: 16px; border-radius: var(--radius-card); background: var(--surface-2); color: var(--text-2); }
+.first-visit-heading { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.first-visit-heading h2 { font-size: 20px; line-height: 24px; font-weight: 700; }
+.first-visit-link { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 13px; color: var(--navy-800); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.visit-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.visit-steps li { display: flex; align-items: flex-start; gap: 8px; }
+.step-number { display: inline-grid; place-items: center; width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%; color: white; background: var(--navy-800); font-size: 13px; font-weight: 700; }
+.visit-steps h3 { font-size: 14px; line-height: 20px; font-weight: 700; }
+.visit-steps p { font-size: 12px; line-height: 18px; color: var(--text-2); margin-top: 2px; }
+.visit-switch { display: none; }
+.site-footer { bottom: 0; background: var(--navy-800); color: #C3CEDF; font-size: 12px; line-height: 18px; }
+.footer-main { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 8px; }
+.footer-brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: white; font-size: 14px; font-weight: 700; line-height: 20px; }
+.footer-brand img { width: 36px; height: 36px; object-fit: contain; border-radius: 50%; background: white; flex-shrink: 0; }
+.footer-contact { display: grid; grid-template-columns: auto auto; align-items: center; column-gap: 20px; font-size: 14px; line-height: 18px; font-style: normal; text-align: right; }
+.footer-contact > :first-child { grid-column: 1 / -1; }
+.footer-contact strong { color: white; margin-right: 4px; }
+.footer-contact-number { display: inline-flex; align-items: center; justify-content: flex-end; min-height: 44px; white-space: nowrap; }
+.footer-contact a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 4px; }
+.footer-address a { display: inline; min-height: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; }
+.footer-rule { border: 0; border-top: 1px solid #3B526F; margin: 0; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 13px; line-height: 16px; }
+.footer-bottom > div { display: flex; align-items: center; gap: 20px; flex-shrink: 0; }
+.footer-bottom a { min-height: 44px; display: inline-flex; align-items: center; text-decoration: underline; text-underline-offset: 4px; }
+.site-footer a:hover { color: white; }
+.site-footer :focus-visible { outline-color: white; }
+.navigation-overlay { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: flex-start; padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left)); background: rgb(11 31 58 / .35); overflow: hidden; }
+.navigation-dialog { width: min(440px, 100%); max-height: 100%; padding: 16px; margin-left: 8px; background: white; border: 1px solid var(--border); border-radius: var(--radius-card); overflow: hidden; }
+.dialog-close { display: block; min-height: 44px; margin-left: auto; margin-bottom: 8px; padding-inline: 12px; color: var(--navy-800); font-weight: 600; border-radius: var(--radius-button); }
+.mobile-navigation { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.mobile-navigation .navigation-link { border: 1px solid var(--border); font-size: 16px; padding-inline: 10px; gap: 10px; }
+@media (min-width: 768px) {
+  /* Match the sidebar's four-pixel inner inset without shifting the body. */
+  .site-header > .container-page { padding-left: calc(var(--edge-left) + 4px); }
+  .header-inner { grid-template-columns: minmax(0, 1fr) auto; }
+  .menu-toggle { display: none; }
+  .site-main { grid-template-columns: 212px minmax(0, 1fr); }
+  .navigation-column { display: block; }
+}
+/* Laptop and wider: room for "Schedule Appointment" on one line (the menu items are short, so it must not wrap). */
+@media (min-width: 1024px) {
+  .site-main { grid-template-columns: 258px minmax(0, 1fr); }
+  .public-nav-group .navigation-link span { white-space: nowrap; }
+}
+@media (max-width: 767px) {
+  .site-layout { --section-gap: 8px; --header-padding: 8px; }
+  .header-inner { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding-block: 8px; }
+  .site-brand { font-size: 15px; gap: 8px; }
+  .site-brand img { width: 40px; height: 40px; }
+  .menu-toggle { grid-column: 2; grid-row: 1; }
+  .header-actions { grid-column: 1 / -1; gap: 12px; }
+  .header-sign-in { font-size: 13px; justify-content: center; }
+  .header-book { flex: 1; min-height: 44px; padding-inline: 10px; font-size: 13px; }
+  .site-main { gap: 12px; }
+  .footer-main { gap: 8px; padding-block: 4px; }
+  .footer-brand { gap: 6px; font-size: 11px; line-height: 16px; }
+  .footer-brand img { width: 28px; height: 28px; }
+  .footer-contact { display: block; font-size: 11px; white-space: nowrap; }
+  .footer-contact > :first-child, .footer-contact > :last-child, .footer-contact strong { display: none; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 0; padding-top: 4px; font-size: 9px; line-height: 13px; }
+  .footer-bottom a { font-size: 11px; }
+  .navigation-dialog { padding: 12px; margin-left: 0; }
+}
+@media (max-height: 500px) and (min-width: 768px) {
+  .site-layout { --edge: 8px; --section-gap: 8px; --header-padding: 6px; }
+  .header-inner { padding-block: 6px; }
+  .site-brand { font-size: 16px; gap: 8px; }
+  .site-brand img { width: 36px; height: 36px; }
+  .header-actions { gap: 12px; }
+  .header-book { min-height: 44px; padding-inline: 12px; font-size: 13px; }
+  .footer-main { padding-block: 4px; }
+  .footer-brand { font-size: 12px; }
+  .footer-brand img { width: 28px; height: 28px; }
+  .footer-contact > :first-child, .footer-contact > :last-child { display: none; }
+  .footer-bottom { font-size: 10px; }
+}
+@media (max-height: 330px) {
+  .navigation-dialog { padding: 8px; }
+  .mobile-navigation { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+  .mobile-navigation .navigation-link { flex-direction: column; gap: 2px; line-height: 16px; font-size: 11px; text-align: center; padding: 4px; }
+  .dialog-close { margin-bottom: 4px; }
+}
+/* Short phone landscape windows need one-row bars, leaving room for a card. */
+@media (max-width: 767px) and (max-height: 500px) and (orientation: landscape) {
+  .site-layout { --header-padding: 6px; }
+  .header-inner { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 4px; padding-block: 6px; }
+  .site-footer .container-page { width: calc(100% - 24px); }
+  .site-brand { min-width: 44px; min-height: 44px; justify-content: center; }
+  .site-brand img { width: 32px; height: 32px; }
+  .site-brand > span { display: none; }
+  .header-actions { grid-column: 2; grid-row: 1; gap: 6px; }
+  .header-sign-in { font-size: 12px; white-space: nowrap; }
+  .header-book { padding-inline: 8px; font-size: 12px; }
+  .menu-toggle { grid-column: 3; }
+  .site-footer > .container-page { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; column-gap: 8px; padding-block: 4px; }
+  .footer-main, .footer-bottom { display: contents; }
+  .footer-brand { grid-column: 1; grid-row: 1; font-size: 10px; line-height: 13px; }
+  .footer-brand img { width: 24px; height: 24px; }
+  .footer-contact { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  .footer-rule { display: none; }
+  .footer-bottom > span { grid-column: 1; grid-row: 2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 8px; line-height: 11px; }
+  .footer-bottom > div { grid-column: 3; grid-row: 1 / 3; align-self: center; gap: 12px; }
+  .footer-bottom a { font-size: 10px; }
+}
+/* The actual space left by the measured bars selects the compact variant. */
+@container home-space (max-width: 760px) or (max-height: 440px) {
+  .home-switch { display: grid; }
+  .home-contents { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+  .home-view:not([data-panel="doctor"]) .doctor-overview,
+  .home-view:not([data-panel="clinic"]) .home-clinic,
+  .home-view:not([data-panel="visit"]) .home-first-visit { display: none; }
+  .home-first-visit { grid-column: auto; height: 100%; }
+  .doctor-overview { grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); }
+  .home-first-visit .first-visit { height: 100%; display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 16px; }
+  .first-visit-heading { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; }
+  .visit-steps { grid-template-columns: 1fr; gap: 20px; }
+  .visit-steps h3 { font-size: 16px; line-height: 24px; }
+  .visit-steps p { font-size: 14px; line-height: 22px; }
+  .step-number { width: 32px; height: 32px; }
+}
+@container home-space (max-width: 480px) {
+  .home-switch { gap: 6px; }
+  .home-switch button { gap: 4px; font-size: 12px; }
+  .doctor-overview { display: grid; grid-template-columns: 88px minmax(0, 1fr); grid-template-rows: auto auto; align-content: center; gap: 12px; padding: 12px; border-radius: var(--radius-card); }
+  .doctor-photo { height: 120px; }
+  .doctor-introduction { display: contents; }
+  .doctor-title { grid-column: 2; align-self: center; }
+  .doctor-title h2 { font-size: 10px; line-height: 14px; letter-spacing: 1px; margin-bottom: 4px; }
+  .doctor-title h1 { font-size: 25px; line-height: 1.15; }
+  .doctor-credentials { font-size: 12px; line-height: 18px; margin-top: 6px; }
+  .doctor-details { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+  .doctor-contact { font-size: 12px; line-height: 18px; }
+  .doctor-contact > div { grid-template-columns: 40px minmax(0, 1fr); gap: 4px; }
+  .doctor-fax { min-height: 20px; }
+  .doctor-bio { padding: 8px; font-size: 12px; gap: 2px; }
+  .bio-full { display: none; }
+  .bio-short { display: inline; }
+  .map-caption { flex-wrap: wrap; padding: 12px; }
+  .map-address { font-size: 14px; line-height: 22px; }
+  .directions-link { font-size: 13px; }
+  .first-visit-heading h2 { font-size: 20px; line-height: 26px; }
+  .first-visit-link { max-width: 84px; font-size: 12px; }
+}
+@container home-space (max-height: 440px) {
+  .home-first-visit .first-visit { padding: 12px; gap: 8px; }
+  .visit-steps { gap: 12px; }
+  .visit-steps h3 { font-size: 15px; line-height: 22px; }
+  .visit-steps p { font-size: 13px; line-height: 20px; }
+}
+@container home-space (max-height: 400px) {
+  .doctor-overview { padding: 10px; gap: 10px; }
+  .doctor-title h2 { display: none; }
+  .doctor-title h1 { font-size: 24px; }
+  .doctor-credentials { font-size: 12px; line-height: 17px; margin-top: 4px; }
+  .doctor-photo { height: 100%; max-height: 120px; }
+  .doctor-introduction { gap: 8px; }
+  .doctor-contact { font-size: 12px; line-height: 18px; }
+  .doctor-contact > div { gap: 4px; }
+  .doctor-bio { min-height: 44px; font-size: 12px; }
+  .first-visit-heading h2 { font-size: 20px; line-height: 24px; }
+  .home-first-visit .first-visit { padding: 12px; gap: 8px; }
+  .visit-steps { gap: 8px; }
+  .visit-steps h3 { font-size: 15px; line-height: 22px; }
+  .visit-steps p { font-size: 13px; line-height: 20px; }
+  .visit-switch { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .visit-switch button { display: grid; place-items: center; min-width: 44px; min-height: 44px; border: 1px solid var(--border-strong); border-radius: var(--radius-button); color: var(--navy-800); background: white; }
+  .visit-switch span { font-size: 12px; color: var(--muted); }
+  .first-visit[data-step="0"] .visit-steps li:not(:nth-child(1)),
+  .first-visit[data-step="1"] .visit-steps li:not(:nth-child(2)),
+  .first-visit[data-step="2"] .visit-steps li:not(:nth-child(3)) { display: none; }
+}
+@container home-space (max-height: 300px) {
+  .doctor-overview { grid-template-columns: 100px minmax(0, 1fr); grid-template-rows: auto auto; align-content: center; gap: 6px; padding: 6px; }
+  .doctor-photo { height: 44px; }
+  .doctor-introduction { display: contents; }
+  .doctor-title { grid-column: 2; }
+  .doctor-title h1 { font-size: 22px; }
+  .doctor-credentials { margin-top: 2px; line-height: 16px; }
+  .doctor-details { grid-column: 1 / -1; display: flex; flex-direction: row; align-items: center; gap: 8px; }
+  .doctor-contact { display: flex; flex: 1; justify-content: space-between; gap: 8px; }
+  .doctor-contact > div { display: block; }
+  .doctor-contact dt, .doctor-fax { display: none !important; }
+  .doctor-bio { flex-shrink: 0; padding: 8px; }
+  .bio-full { display: none; }
+  .bio-short { display: inline; }
+  .home-first-visit .first-visit { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); grid-template-rows: auto auto; align-content: center; padding: 6px; gap: 6px; }
+  .first-visit-heading { grid-column: 1; grid-row: 1; }
+  .first-visit-heading h2 { font-size: 18px; line-height: 22px; }
+  .first-visit-link { display: none; }
+  .visit-steps { grid-column: 2; grid-row: 1 / 3; }
+  .visit-steps li { gap: 6px; }
+  .visit-steps h3 { font-size: 14px; line-height: 19px; }
+  .visit-steps p { font-size: 12px; line-height: 17px; }
+  .step-number { width: 24px; height: 24px; }
+  .visit-switch { grid-column: 1; grid-row: 2; gap: 4px; }
+  .visit-switch span { font-size: 10px; }
+  .map-caption { padding: 8px; font-size: 12px; line-height: 17px; }
+  .map-fax { display: block; }
+}
+@container home-space (max-width: 480px) and (max-height: 300px) {
+  .doctor-overview { grid-template-columns: 76px minmax(0, 1fr); }
+}
+
+/* These rules affect only MainLayout. Sign-up uses its existing separate shell. */
+.site-layout .information-page, .site-layout .compact-page { height: 100%; overflow: hidden; gap: 12px; }
+.site-layout .page-heading { flex-shrink: 0; }
+.site-layout .page-heading h1 { font-size: clamp(26px, 3vw, 40px); }
+.site-layout .section-panels { flex: 1; min-height: 0; gap: 10px; overflow: hidden; }
+.site-layout .panel-controls { flex-shrink: 0; flex-wrap: nowrap; }
+.site-layout .panel-controls button { flex: 1; min-width: 0; padding-inline: 8px; }
+.site-layout .panel-select { display: none; }
+.site-layout .panel-body { flex: 1; min-height: 0; overflow: hidden; }
+.viewport-pages { position: relative; display: flex; flex-direction: column; flex: 1; height: 100%; min-height: 0; min-width: 0; gap: 8px; overflow: hidden; }
+.viewport-pages-body { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+.viewport-page-item { position: absolute; width: 100%; top: 0; left: 0; visibility: hidden; pointer-events: none; color: var(--text-2); font-size: 15px; line-height: 24px; }
+.viewport-page-item.is-visible { position: static; visibility: visible; pointer-events: auto; flex-shrink: 0; }
+.viewport-page-item > h2 { font-size: 22px; line-height: 28px; font-weight: 700; }
+.viewport-page-controls { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 44px; }
+.viewport-page-controls button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--border-strong); border-radius: var(--radius-button); background: white; color: var(--navy-800); }
+.viewport-page-controls span { color: var(--muted); font-size: 13px; }
+.site-layout .viewport-page-item .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+.site-layout .viewport-page-item .information-card { padding: 16px; }
+.site-layout .information-card h2 { font-size: 22px; line-height: 28px; font-weight: 700; }
+.site-layout .information-card h3 { font-size: 20px; line-height: 26px; font-weight: 700; }
+.site-layout .viewport-page-item .input { min-height: 44px; height: 44px; }
+.site-layout .viewport-page-item label { font-size: 14px; line-height: 20px; gap: 6px; }
+.site-layout .compact-form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.site-layout .single-process { grid-template-columns: 1fr; }
+.site-layout .process-list h3 { font-weight: 700; font-size: 18px; line-height: 24px; }
+.site-layout .about-photo { height: 180px; }
+.site-layout .location-map-panel .clinic-map { height: clamp(80px, calc(var(--page-space-height, 280px) - 52px), 280px); }
+.site-layout .location-map-panel .clinic-map iframe { flex: 1; height: 100%; }
+.site-layout .location-map-panel .map-caption { font-size: 12px; line-height: 18px; padding: 10px; }
+.site-layout .sign-in-view { height: 100%; min-height: 0; overflow: hidden; padding: 0; }
+.site-layout .sign-in-card { max-height: 100%; min-height: 0; }
+.site-layout .sign-in-card > :not(.viewport-pages) { flex-shrink: 0; }
+.site-layout .sign-in-help { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.site-layout .sign-in-help a { display: inline-flex; align-items: center; min-height: 44px; }
+.site-layout .booking-form { height: 100%; min-height: 0; flex: 1; overflow: hidden; gap: 12px; padding: 16px; }
+.site-layout .booking-progress, .site-layout .booking-actions { flex-shrink: 0; }
+.site-layout .booking-fields { flex: 1; min-height: 0; overflow: hidden; }
+.site-layout .booking-confirmation { height: 100%; min-height: 0; overflow: hidden; padding: 16px; gap: 12px; align-items: stretch; }
+.confirmation-heading { display: flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; }
+.confirmation-heading h2 { font-size: 26px; line-height: 32px; }
+.site-layout .booking-actions { padding-top: 8px; }
+.site-layout .admin-heading { flex-direction: row; align-items: center; justify-content: space-between; }
+.site-layout .admin-heading button { min-height: 44px; padding-inline: 8px; font-size: 13px; }
+.appointment-status { align-self: flex-start; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+.site-layout .view-not-found > section { padding-block: 12px; }
+
+@container page-space (max-width: 600px) or (max-height: 450px) {
+  .site-layout .page-heading { gap: 4px; }
+  .site-layout .page-heading h1 { font-size: 26px; }
+  .site-layout .about-grid { grid-template-columns: 88px minmax(0, 1fr); gap: 12px; }
+  .site-layout .about-photo { height: 100px; }
+  .site-layout .about-grid h2 { font-size: 18px; line-height: 24px; }
+  .site-layout .about-grid .information-stack { gap: 8px; }
+  .site-layout .sign-in-card { gap: 6px; padding: 8px 12px; }
+  .site-layout .sign-in-card > div:first-child > p { display: none; }
+  .site-layout .sign-in-card h1 { margin: 0; font-size: 28px; line-height: 34px; }
+  .site-layout .sign-in-card .account-help { font-size: 0; line-height: 0; }
+  .site-layout .sign-in-card .account-help a { font-size: 13px; line-height: 20px; }
+  .site-layout .sign-in-help { font-size: 13px; }
+  .site-layout .viewport-page-item { font-size: 14px; line-height: 20px; }
+  .site-layout .information-card { padding: 10px; gap: 6px; }
+  .site-layout .viewport-page-item .information-card { padding: 10px; }
+  .site-layout .information-card h2 { font-size: 18px; line-height: 22px; }
+  .site-layout .information-card h3 { font-size: 18px; line-height: 22px; }
+  .site-layout .lead-text { font-size: 15px; line-height: 22px; }
+  .site-layout .booking-form { padding: 8px; gap: 8px; }
+  .site-layout .booking-progress { padding-bottom: 4px; gap: 4px 12px; }
+  .site-layout .booking-progress h2 { font-size: 18px; line-height: 24px; }
+  .site-layout .inline-actions { gap: 8px; }
+  .site-layout .inline-actions .btn-navy, .site-layout .inline-actions .btn-outline { padding-inline: 12px; font-size: 13px; }
+}
+@container page-space (max-height: 260px) {
+  .site-layout .page-heading > .eyebrow { display: none; }
+  .site-layout .page-heading h1 { font-size: 24px; line-height: 28px; }
+  .site-layout .information-page, .site-layout .compact-page { gap: 8px; }
+  .site-layout .viewport-page-item .information-card > svg { display: none; }
+  .site-layout .panel-controls button { min-height: 44px; padding-block: 4px; line-height: 16px; }
+  .site-layout .viewport-page-item > h2 { font-size: 18px; line-height: 24px; }
+  .site-layout .viewport-page-item .information-card { padding: 8px; gap: 4px; }
+  .site-layout .about-photo { height: 80px; }
+  .site-layout .location-map-panel .map-caption { padding: 6px 8px; }
+  .site-layout .location-map-panel .map-address > svg { display: none; }
+  .site-layout .location-map-panel .directions-link { min-height: 44px; padding-inline: 6px; font-size: 11px; }
+}
+@container page-space (max-height: 260px) and (min-width: 500px) {
+  .site-layout .sign-in-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 44px; gap: 8px 16px; }
+  .site-layout .sign-in-card > .viewport-pages { grid-column: 1; grid-row: 1 / 3; }
+  .site-layout .sign-in-card > div:first-child { grid-column: 2; grid-row: 1; }
+  .site-layout .sign-in-card > button { grid-column: 2; grid-row: 2; }
+  .site-layout .sign-in-help { gap: 8px; }
+  .site-layout .sectioned-page { display: grid; grid-template-columns: 132px minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 8px 12px; }
+  .site-layout .sectioned-page > .page-heading { grid-column: 1; grid-row: 1; }
+  .site-layout .sectioned-page .section-panels { display: contents; }
+  .site-layout .sectioned-page .panel-controls { display: none; }
+  .site-layout .sectioned-page .panel-select { display: flex; grid-column: 1; grid-row: 2; }
+  .site-layout .sectioned-page .panel-body { grid-column: 2; grid-row: 1 / 3; height: 100%; }
+  .site-layout .booking-view { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 12px; }
+  .site-layout .booking-form { display: grid; grid-template-columns: minmax(0, 1fr) 64px; grid-template-rows: 28px minmax(0, 1fr); height: 100%; }
+  .site-layout .booking-progress { grid-column: 1 / -1; grid-row: 1; }
+  .site-layout .booking-fields { grid-column: 1; grid-row: 2; height: 100%; }
+  .site-layout .booking-actions { grid-column: 2; grid-row: 2; flex-direction: column; padding-top: 0; border: 0; justify-content: flex-end; }
+  .site-layout .booking-actions button { padding-inline: 6px; min-height: 44px; font-size: 12px; }
+  .site-layout .booking-actions .btn-primary { font-size: 10px; white-space: normal; }
+}
+@media (max-width: 767px) and (max-height: 540px) and (orientation: portrait) {
+  .site-footer .footer-bottom { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; }
+  .site-footer .footer-bottom > span { font-size: 8px; line-height: 11px; }
+  .site-footer .footer-bottom > div { gap: 8px; }
+  .site-footer .footer-bottom a { font-size: 10px; }
+}
+@container page-space (max-height: 260px) {
+  .site-layout .booking-view { display: flex; }
+  .site-layout .booking-view > .page-heading { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .site-layout .booking-form { padding: 6px; gap: 6px; }
+  .site-layout .booking-progress { flex-wrap: nowrap; padding-bottom: 2px; gap: 8px; }
+  .site-layout .booking-progress h2 { font-size: 16px; line-height: 22px; }
+  .site-layout .booking-progress span { font-size: 11px; white-space: nowrap; }
+  .site-layout .booking-actions button, .site-layout .booking-confirmation > button { min-height: 44px; height: 44px; }
+  .site-layout .booking-confirmation { padding: 10px; gap: 8px; }
+}
+/* Small screens: when the sign-in error shows, it takes the place of the "Sign in" heading (the button still says Sign in),
+   so the email and password stay on the same page as the message */
+@container page-space (max-width: 600px) or (max-height: 450px) {
+  .site-layout .sign-in-card:has(.form-error) h1 { display: none; }
+}
+/* Phones (home page one section at a time): the video button spans the box, under the doctor's details */
+@container home-space (max-width: 480px) {
+  .office-video { grid-column: 1 / -1; }
+  .office-video-button { width: 100%; justify-content: center; min-height: 40px; }
+  .doctor-overview:has(.office-video) { gap: 6px; padding-block: 8px; }
+  .doctor-overview:has(.office-video) .doctor-contact a { min-height: 36px; }
+  .doctor-introduction:has(.office-video) .doctor-title h1 { font-size: 23px; }
+}
+/* Very short screens: no room for the video on the home page */
+@container home-space (max-height: 300px) { .office-video { display: none; } }

@@ -1,0 +1,97 @@
+/* Doctor Patient and Patient details views only. No header/dashboard/public rules. */
+.page-content.view-doctor-patients,
+.page-content.view-doctor-details { overflow-y: auto; overflow-x: hidden; container-type: inline-size; }
+
+.view-doctor-patients .doctor-patient-workflow,
+.view-doctor-details .doctor-patient-workflow,
+.view-doctor-details .portal-form-view { height: auto; min-height: 100%; overflow: visible; gap: 16px; padding: 2px 4px 20px; }
+
+.view-doctor-patients .doctor-schedule-filters { display: grid; grid-template-columns: minmax(180px, 240px) minmax(0, 1fr); gap: 24px; }
+.view-doctor-patients .doctor-schedule-filters label { display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 400; }
+.view-doctor-patients .doctor-schedule-filters label > span { display: flex; align-items: center; gap: 8px; }
+.view-doctor-patients .doctor-schedule-filters input { min-width: 0; width: 100%; min-height: 48px; padding: 10px 12px; font: inherit; color: var(--ink); background: white; border: 1px solid #D5DAE3; border-radius: 10px; }
+.view-doctor-patients .doctor-patient-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.view-doctor-patients .doctor-schedule-caption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; font-size: 15px; color: var(--muted); }
+.view-doctor-patients .doctor-schedule-scroll { width: 100%; max-width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; background: white; }
+.view-doctor-patients .doctor-schedule-table { display: table; width: 100%; min-width: 980px; table-layout: fixed; border-collapse: collapse; font-size: 15px; line-height: 26px; }
+.view-doctor-patients .doctor-schedule-table thead { display: table-header-group; }
+.view-doctor-patients .doctor-schedule-table tbody { display: table-row-group; }
+.view-doctor-patients .doctor-schedule-table tr { display: table-row; }
+.view-doctor-patients .doctor-schedule-table th,
+.view-doctor-patients .doctor-schedule-table td { display: table-cell; padding: 16px 10px; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--border); }
+.view-doctor-patients .doctor-schedule-table th { background: var(--surface-2); color: var(--navy-800); font-weight: 700; white-space: nowrap; }
+.view-doctor-patients .doctor-schedule-table td { color: var(--text-2); }
+.view-doctor-patients .doctor-schedule-table tr:last-child td { border-bottom: 0; }
+.view-doctor-patients .doctor-schedule-table a { color: var(--navy-800); text-decoration: underline; text-underline-offset: 3px; }
+.view-doctor-patients .doctor-schedule-table small { display: block; font-size: 13px; color: var(--muted); }
+.view-doctor-patients .doctor-col-serial { width: 64px; }
+.view-doctor-patients .doctor-col-time { width: 110px; }
+.view-doctor-patients .doctor-col-name { width: 170px; }
+.view-doctor-patients .doctor-col-forms { width: 156px; }
+.view-doctor-patients .doctor-col-age { width: 54px; }
+.view-doctor-patients .doctor-col-related { width: 150px; }
+.view-doctor-patients .doctor-col-status { width: 276px; }
+.view-doctor-patients .doctor-directory-table { min-width: 900px; }
+.view-doctor-patients .doctor-col-age { width: 70px; }
+.view-doctor-patients .doctor-col-related { width: 170px; }
+.view-doctor-patients .doctor-col-patient-status { width: 230px; }
+.view-doctor-patients .doctor-col-check-in { width: 150px; }
+.view-doctor-patients .doctor-questionnaire-status,
+.view-doctor-patients .doctor-attendance-actions { display: flex; flex-direction: row; align-items: center; gap: 8px; }
+.view-doctor-patients .doctor-questionnaire-status { white-space: nowrap; }
+.view-doctor-patients .doctor-attendance-actions .btn-navy,
+.view-doctor-patients .doctor-attendance-actions .btn-outline { flex-shrink: 0; font-size: 15px; gap: 4px; padding: 10px 8px; min-height: 48px; white-space: nowrap; border-radius: 10px; }
+.view-doctor-patients .doctor-checkin-reason { font-size: 13px; line-height: 20px; color: #684100; }
+.view-doctor-patients .doctor-attendance-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 16px; border: 1px solid var(--border); background: white; border-radius: 16px; }
+.view-doctor-patients .doctor-attendance-confirm p { flex: 1; min-width: 180px; }
+
+.view-doctor-patients .doctor-status,
+.view-doctor-details .doctor-status { display: inline-flex; align-items: center; gap: 4px; border-radius: 100px; padding: 4px 8px; font-size: 13px; line-height: 24px; white-space: nowrap; }
+.view-doctor-patients .doctor-status.is-complete,
+.view-doctor-details .doctor-status.is-complete { background: #E7F4EC; color: #14532D; }
+.view-doctor-patients .doctor-status.is-pending,
+.view-doctor-details .doctor-status.is-pending { background: #FFF4E0; color: #684100; }
+
+.view-doctor-details .patient-chart-heading { flex-wrap: wrap; }
+.view-doctor-details .portal-tab-content,
+.view-doctor-details .doctor-chart-sections,
+.view-doctor-details .doctor-report-list,
+.view-doctor-details .clinical-notes,
+.view-doctor-details .soap-editor,
+.view-doctor-details .recorder-view,
+.view-doctor-details .doctor-recorder-fields { display: flex; flex-direction: column; flex: none; min-height: 0; height: auto; gap: 16px; overflow: visible; }
+.view-doctor-details .doctor-chart-sections { padding: 2px; }
+.view-doctor-details .doctor-chart-sections .profile-value dd { overflow-wrap: anywhere; }
+.view-doctor-details .doctor-report-list .doctor-report-row { flex-wrap: wrap; }
+.view-doctor-details .doctor-report-list .doctor-report-row > div:first-of-type { min-width: 160px; }
+.view-doctor-details .doctor-report-actions { display: flex; flex: none; align-items: center; flex-wrap: wrap; gap: 8px; }
+.view-doctor-details .doctor-report-actions .btn-outline,
+.view-doctor-details .doctor-report-actions .btn-navy { font-size: 15px; min-height: 48px; padding: 10px 12px; gap: 6px; }
+.view-doctor-details .doctor-report-help { color: var(--muted); font-size: 15px; line-height: 26px; }
+.view-doctor-details .portal-wizard { flex: none; overflow: visible; padding: 28px; }
+.view-doctor-details .doctor-form-fields { display: flex; flex: none; flex-direction: column; gap: 24px; overflow: visible; }
+.view-doctor-details .doctor-form-fields > h2 { font-size: 20px; line-height: 28px; font-weight: 700; color: var(--navy-800); }
+.view-doctor-details .portal-field { font-size: 16px; line-height: 26px; font-weight: 400; }
+.view-doctor-details .portal-field .input { font-size: 16px; }
+.view-doctor-details .portal-field textarea { min-height: 120px; max-height: none; overflow: auto; resize: vertical; }
+.view-doctor-details .doctor-choice-field { margin: 0; padding: 0; min-width: 0; border: 0; }
+.view-doctor-details .doctor-choice-field legend { margin-bottom: 8px; }
+.view-doctor-details .doctor-choice-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.view-doctor-details .doctor-radio-option { display: inline-flex; flex-direction: row; align-items: center; justify-content: flex-start; gap: 8px; border: 1px solid #D5DAE3; border-radius: 10px; min-height: 48px; padding: 10px 12px; background: white; color: var(--text-2); font-size: 15px; font-weight: 400; }
+.view-doctor-details .doctor-radio-option.is-selected { border-color: var(--navy-800); background: var(--surface-2); color: var(--navy-800); }
+.view-doctor-details .doctor-radio-option input { width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--navy-800); }
+.view-doctor-details .portal-form-actions { flex-wrap: wrap; }
+.view-doctor-details .soap-text { flex: none; height: auto; min-height: 0; }
+.view-doctor-details .soap-text textarea { display: block; width: 100%; min-height: 240px; padding: 12px; border: 1px solid #D5DAE3; border-radius: 10px; background: white; font-size: 16px; line-height: 26px; resize: vertical; overflow: auto; }
+.view-doctor-details .recording-consent { flex-direction: row; align-items: center; }
+.view-doctor-details .recording-consent input { width: 24px; height: 24px; flex-shrink: 0; accent-color: var(--navy-800); }
+.view-doctor-details .recording-actions,
+.view-doctor-details .notes-actions { flex-wrap: wrap; }
+
+@media (max-width: 680px) {
+  .view-doctor-patients .doctor-schedule-filters { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .view-doctor-details .portal-wizard { padding: 16px; }
+  .view-doctor-details .patient-chart-heading > label { width: 100%; flex: auto; }
+  .view-doctor-details .patient-chart-heading select { max-width: 100%; }
+  .view-doctor-details .doctor-report-actions { width: 100%; }
+}

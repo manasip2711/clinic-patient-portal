@@ -1,0 +1,163 @@
+{
+  "health": {
+    "kind": "health",
+    "title": "Health Questionnaire",
+    "intro": "Select any past or current problems and the treatment you would like. If you have no health issues, leave the boxes unchecked and press Save to complete this questionnaire.",
+    "columns": [
+      {
+        "key": "past",
+        "label": "Past"
+      },
+      {
+        "key": "current",
+        "label": "Current"
+      },
+      {
+        "key": "desireTreatment",
+        "label": "Desire Treatment"
+      }
+    ],
+    "rows": [
+      {
+        "key": "headache",
+        "label": "Headaches"
+      },
+      {
+        "key": "tmj",
+        "label": "TMJ"
+      },
+      {
+        "key": "neckPain",
+        "label": "Neck"
+      },
+      {
+        "key": "shoulderPain",
+        "label": "Shoulder"
+      },
+      {
+        "key": "shoulderBladePain",
+        "label": "Shoulder blade"
+      },
+      {
+        "key": "upperArm",
+        "label": "Upper arm"
+      },
+      {
+        "key": "elbow",
+        "label": "Elbow"
+      },
+      {
+        "key": "lowerArm",
+        "label": "Lower arm"
+      },
+      {
+        "key": "wrist",
+        "label": "Wrist"
+      },
+      {
+        "key": "hand",
+        "label": "Hand"
+      },
+      {
+        "key": "fingers",
+        "label": "Fingers"
+      },
+      {
+        "key": "midBackPain",
+        "label": "Mid back"
+      },
+      {
+        "key": "lowBackPain",
+        "label": "Low back"
+      },
+      {
+        "key": "buttockPain",
+        "label": "Buttock"
+      },
+      {
+        "key": "hipPain",
+        "label": "Hip"
+      },
+      {
+        "key": "upperLeg",
+        "label": "Upper leg"
+      },
+      {
+        "key": "kneePain",
+        "label": "Knee"
+      },
+      {
+        "key": "lowerLeg",
+        "label": "Lower leg"
+      },
+      {
+        "key": "ankle",
+        "label": "Ankle"
+      },
+      {
+        "key": "foot",
+        "label": "Foot"
+      },
+      {
+        "key": "toes",
+        "label": "Toes"
+      }
+    ]
+  },
+  "fitness": {
+    "kind": "fitness",
+    "title": "Fitness Questionnaire",
+    "intro": "For each lifestyle habit, choose the problem status and tick the box if you would like a behavior change program. Then press Save.",
+    "statuses": [
+      "No Problem",
+      "Have Problem"
+    ],
+    "rows": [
+      {
+        "key": "nutrition",
+        "label": "Nutrition/Eating"
+      },
+      {
+        "key": "exercise",
+        "label": "Excercise/Fitness"
+      },
+      {
+        "key": "weight",
+        "label": "Weight Management"
+      },
+      {
+        "key": "flexibility",
+        "label": "Muscle Flexibility/Strength"
+      },
+      {
+        "key": "stress",
+        "label": "Stress Management"
+      },
+      {
+        "key": "diabetes",
+        "label": "Diabetes"
+      },
+      {
+        "key": "sleep",
+        "label": "Sleeping Disturbance"
+      },
+      {
+        "key": "addictive",
+        "label": "Addictive Behavior",
+        "withText": true
+      },
+      {
+        "key": "cardio",
+        "label": "Cardiovascular(heart)"
+      },
+      {
+        "key": "cancer",
+        "label": "Cancer"
+      },
+      {
+        "key": "lab",
+        "label": "Lab Assessment Values"
+      }
+    ]
+  }
+}

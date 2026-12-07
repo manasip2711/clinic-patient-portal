@@ -1,0 +1,28 @@
+.soap-editor-fields { border:0; margin:0; padding:0; min-width:0; display:grid; gap:1rem }
+.soap-details,.soap-services { display:grid; gap:1rem; margin:1rem 0; min-width:0 }
+.soap-details h3,.soap-services h3,.soap-complaint h4,.soap-service-list h4 { margin:0; color:#0f2747 }
+.soap-grid,.soap-values,.soap-service-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:.85rem }
+.soap-complaint,.soap-service-list article { display:grid; gap:.7rem; border:1px solid #becbd8; border-radius:16px; padding:1rem; background:#f7fafc; min-width:0 }
+.soap-details input,.soap-details select,.soap-details textarea { min-height:48px; max-width:100%; font:inherit }
+.soap-details textarea { resize:vertical }
+.soap-details .dc-btn,.soap-services .dc-btn { justify-self:start; min-height:48px }
+.soap-choices { border:0; margin:0; padding:0; min-width:0 }
+.soap-choices legend,.soap-values b { color:#18354e; font-weight:700 }
+.soap-choices div { display:flex; gap:.45rem; flex-wrap:wrap; margin-top:.35rem }
+.soap-choices button { min-height:48px; padding:.48rem 1rem; border:1px solid #61758a; border-radius:.6rem; background:white; color:#0f2747; font:inherit; cursor:pointer }
+.soap-choices button[aria-pressed=true] { background:#0f2747; color:white; border-color:#0f2747; font-weight:700 }
+.soap-choices button:focus-visible,.soap-mobility summary:focus-visible { outline:3px solid #336fa5; outline-offset:2px }
+.soap-values>div { display:grid; align-content:start; gap:.2rem; white-space:pre-wrap; overflow-wrap:anywhere }
+.soap-mobility summary { min-height:48px; padding:.7rem 0; cursor:pointer; font-weight:700 }
+.dc-soap-read .soap-details,.dc-soap-read .soap-values,.dc-soap-read .soap-services { margin:.7rem 0 }
+.soap-complaint-heading { display:flex; align-items:center; justify-content:space-between; gap:.5rem 1rem; flex-wrap:wrap }
+.soap-patient-statement { padding:.75rem 1rem; border-left:3px solid #7b94ad; background:#f5f7fa; overflow-wrap:anywhere }
+.soap-patient-statement h4,.soap-patient-statement p { margin:.25rem 0; white-space:pre-wrap }
+.soap-service-table { max-width:100%; overflow-x:auto; border:1px solid #becbd8; border-radius:.65rem }
+.soap-service-table table { border-collapse:collapse; width:100%; text-align:left; font-size:.94rem }
+.soap-service-table th,.soap-service-table td { padding:.6rem .75rem; vertical-align:top; overflow-wrap:anywhere }
+.soap-service-table thead th { background:#f5f7fa; color:#0f2747 }
+.soap-service-table tbody th { font-weight:500 }
+.soap-service-table tbody th strong { display:block }
+.soap-service-table tbody tr { border-top:1px solid #d3dde6 }
+@media (max-width:650px) { .soap-service-table table { min-width:36rem } }

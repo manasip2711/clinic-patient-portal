@@ -1,0 +1,3892 @@
+[
+ {
+  "code": "G44.011",
+  "description": "Episodic cluster headache, intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.019",
+  "description": "Episodic cluster headache, not intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.021",
+  "description": "Chronic cluster headache, intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.029",
+  "description": "Chronic cluster headache, not intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.1",
+  "description": "Vascular headache, not elsewhere classified",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.201",
+  "description": "Tension-type headache, unspecified, intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.209",
+  "description": "Tension-type headache, unspecified, not intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.211",
+  "description": "Episodic tension-type headache, intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.219",
+  "description": "Episodic tension-type headache, not intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.221",
+  "description": "Chronic tension-type headache, intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.229",
+  "description": "Chronic tension-type headache, not intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.311",
+  "description": "Acute post-traumatic headache, intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.319",
+  "description": "Acute post-traumatic headache, not intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.321",
+  "description": "Chronic post-traumatic headache, intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "G44.329",
+  "description": "Chronic post-traumatic headache, not intractable",
+  "group": "Headache",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Headache",
+  "medicare": false
+ },
+ {
+  "code": "M23.51",
+  "description": "Chronic instability of knee, right knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Chronic Instability",
+  "medicare": false
+ },
+ {
+  "code": "M23.52",
+  "description": "Chronic instability of knee, left knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Chronic Instability",
+  "medicare": false
+ },
+ {
+  "code": "M25.411",
+  "description": "Effusion, right shoulder",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.412",
+  "description": "Effusion, left shoulder",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.421",
+  "description": "Effusion, right elbow",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.422",
+  "description": "Effusion, left elbow",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.431",
+  "description": "Effusion, right wrist",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.432",
+  "description": "Effusion, left wrist",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.441",
+  "description": "Effusion, right hand",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.442",
+  "description": "Effusion, left hand",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.451",
+  "description": "Effusion, right hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.452",
+  "description": "Effusion, left hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.461",
+  "description": "Effusion, right knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.462",
+  "description": "Effusion, left knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.471",
+  "description": "Effusion, right ankle",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.472",
+  "description": "Effusion, left ankle",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.474",
+  "description": "Effusion, right foot",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "R",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.475",
+  "description": "Effusion, left foot",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "L",
+  "condition": "Effusion",
+  "medicare": false
+ },
+ {
+  "code": "M25.511",
+  "description": "Pain in right shoulder",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.512",
+  "description": "Pain in left shoulder",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.521",
+  "description": "Pain in right elbow",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.522",
+  "description": "Pain in left elbow",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.531",
+  "description": "Pain in right wrist",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.532",
+  "description": "Pain in left wrist",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.541",
+  "description": "Pain in joints of right hand",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.542",
+  "description": "Pain in joints of left hand",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.551",
+  "description": "Pain in right hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.552",
+  "description": "Pain in left hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.561",
+  "description": "Pain in right knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.562",
+  "description": "Pain in left knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.571",
+  "description": "Pain in right ankle and joints of right foot",
+  "group": "Lower Extremity",
+  "subBody": "Ankle and Joints of Foot",
+  "bodyPart": "Ankle and Joints of Foot",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M25.572",
+  "description": "Pain in left ankle and joints of left foot",
+  "group": "Lower Extremity",
+  "subBody": "Ankle and Joints of Foot",
+  "bodyPart": "Ankle and Joints of Foot",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M26.603",
+  "description": "Bilateral temporomandibular joint disorder, unspecified",
+  "group": "TMJ",
+  "subBody": "Jaw",
+  "bodyPart": "Jaw",
+  "side": "",
+  "condition": "TMJ",
+  "medicare": false
+ },
+ {
+  "code": "M26.621",
+  "description": "Arthralgia of right temporomandibular joint",
+  "group": "TMJ",
+  "subBody": "Jaw",
+  "bodyPart": "Jaw",
+  "side": "R",
+  "condition": "TMJ",
+  "medicare": false
+ },
+ {
+  "code": "M26.622",
+  "description": "Arthralgia of left temporomandibular joint",
+  "group": "TMJ",
+  "subBody": "Jaw",
+  "bodyPart": "Jaw",
+  "side": "L",
+  "condition": "TMJ",
+  "medicare": false
+ },
+ {
+  "code": "M26.623",
+  "description": "Arthralgia of bilateral temporomandibular joint",
+  "group": "TMJ",
+  "subBody": "Jaw",
+  "bodyPart": "Jaw",
+  "side": "",
+  "condition": "TMJ",
+  "medicare": false
+ },
+ {
+  "code": "M41.07",
+  "description": "Infantile idiopathic scoliosis, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbosacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.122",
+  "description": "Adolescent idiopathic scoliosis, cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.123",
+  "description": "Adolescent idiopathic scoliosis, cervicothoracic region",
+  "group": "Cervical",
+  "subBody": "Cervicothoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.124",
+  "description": "Adolescent idiopathic scoliosis, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.125",
+  "description": "Adolescent idiopathic scoliosis, thoracolumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Thoracolumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.126",
+  "description": "Adolescent idiopathic scoliosis, lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.127",
+  "description": "Adolescent idiopathic scoliosis, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbosacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.34",
+  "description": "Thoracogenic scoliosis, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.35",
+  "description": "Thoracogenic scoliosis, thoracolumbar region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracolumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.41",
+  "description": "Neuromuscular scoliosis, occipito-atlanto-axial region",
+  "group": "Cervical",
+  "subBody": "Occipito-Atlanto-Axial",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.42",
+  "description": "Neuromuscular scoliosis, cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.43",
+  "description": "Neuromuscular scoliosis, cervicothoracic region",
+  "group": "Cervical",
+  "subBody": "Cervicothoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.44",
+  "description": "Neuromuscular scoliosis, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.45",
+  "description": "Neuromuscular scoliosis, thoracolumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Thoracolumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.46",
+  "description": "Neuromuscular scoliosis, lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M41.47",
+  "description": "Neuromuscular scoliosis, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbosacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "M43.11",
+  "description": "Spondylolisthesis, occipito-atlanto-axial region",
+  "group": "Cervical",
+  "subBody": "Occipito-Atlanto-Axial",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M43.12",
+  "description": "Spondylolisthesis, cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M43.13",
+  "description": "Spondylolisthesis, cervicothoracic region",
+  "group": "Cervical",
+  "subBody": "Cervicothoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M43.14",
+  "description": "Spondylolisthesis, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M43.15",
+  "description": "Spondylolisthesis, thoracolumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Thoracolumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M43.16",
+  "description": "Spondylolisthesis, lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M43.17",
+  "description": "Spondylolisthesis, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbosacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M43.18",
+  "description": "Spondylolisthesis, sacral and sacrococcygeal region",
+  "group": "Sacral and Sacrococcygeal",
+  "subBody": "Sacral and Sacrococcygeal",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "M48.01",
+  "description": "Spinal stenosis, occipito-atlanto-axial region",
+  "group": "Cervical",
+  "subBody": "Occipito-Atlanto-Axial",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.02",
+  "description": "Spinal stenosis, cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.03",
+  "description": "Spinal stenosis, cervicothoracic region",
+  "group": "Cervical",
+  "subBody": "Cervicothoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.04",
+  "description": "Spinal stenosis, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.05",
+  "description": "Spinal stenosis, thoracolumbar region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracolumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal Stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.061",
+  "description": "Spinal stenosis, lumbar region without neurogenic claudication",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.062",
+  "description": "Spinal stenosis, lumbar region with neurogenic claudication",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.07",
+  "description": "Spinal stenosis, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbosacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal Stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M48.08",
+  "description": "Spinal stenosis, sacral and sacrococcygeal region",
+  "group": "Sacral and Sacrococcygeal",
+  "subBody": "Sacral and Sacrococcygeal",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spinal stenosis",
+  "medicare": false
+ },
+ {
+  "code": "M50.121",
+  "description": "Cervical disc disorder at C4-C5 level with radiculopathy",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M50.122",
+  "description": "Cervical disc disorder at C5-C6 level with radiculopathy",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M50.123",
+  "description": "Cervical disc disorder at C6-C7 level with radiculopathy",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M51.04",
+  "description": "Intervertebral disc disorders with myelopathy, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M51.05",
+  "description": "Intervertebral disc disorders with myelopathy, thoracolumbar region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M51.06",
+  "description": "Intervertebral disc disorders with myelopathy, lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M51.07",
+  "description": "Intervertebral disc disorders with myelopathy, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M51.14",
+  "description": "Intervertebral disc disorders with radiculopathy, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M51.15",
+  "description": "Intervertebral disc disorders with radiculopathy, thoracolumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M51.16",
+  "description": "Intervertebral disc disorders with radiculopathy, lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M51.17",
+  "description": "Intervertebral disc disorders with radiculopathy, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Intervertebral Disc Disorders",
+  "medicare": false
+ },
+ {
+  "code": "M53.0",
+  "description": "Cervicocranial syndrome",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Cervicocranial",
+  "medicare": false
+ },
+ {
+  "code": "M53.1",
+  "description": "Cervicobrachial syndrome",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Cervicobrachia",
+  "medicare": false
+ },
+ {
+  "code": "M54.01",
+  "description": "Radiculitis affecting regions of neck and back, occipito-atlanto-axial region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculitis",
+  "medicare": false
+ },
+ {
+  "code": "M54.02",
+  "description": "Radiculitis affecting regions of neck and back, cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculitis",
+  "medicare": false
+ },
+ {
+  "code": "M54.03",
+  "description": "Radiculitis affecting regions of neck and back, cervicothoracic region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculitis",
+  "medicare": false
+ },
+ {
+  "code": "M54.04",
+  "description": "Panniculitis affecting regions of neck and back, thoracic region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculitis",
+  "medicare": false
+ },
+ {
+  "code": "M54.05",
+  "description": "Radiculitis affecting regions of neck and back, thoracolumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculitis",
+  "medicare": false
+ },
+ {
+  "code": "M54.06",
+  "description": "Panniculitis affecting regions of neck and back, lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculitis",
+  "medicare": false
+ },
+ {
+  "code": "M54.08",
+  "description": "Radiculitis affecting regions of neck and back, sacral and sacrococcygeal region",
+  "group": "Sacral and Sacrococcygeal",
+  "subBody": "Sacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculitis",
+  "medicare": false
+ },
+ {
+  "code": "M54.11",
+  "description": "Radiculopathy, occipito-atlanto-axial region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.12",
+  "description": "Radiculopathy, cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.13",
+  "description": "Radiculopathy, cervicothoracic region",
+  "group": "Cervical",
+  "subBody": "Cervicothoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.14",
+  "description": "Radiculopathy, thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.15",
+  "description": "Radiculopathy, thoracolumbar region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.16",
+  "description": "Radiculopathy, lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.17",
+  "description": "Radiculopathy, lumbosacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbosacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.18",
+  "description": "Radiculopathy, sacral and sacrococcygeal region",
+  "group": "Sacral and Sacrococcygeal",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Radiculopathy",
+  "medicare": false
+ },
+ {
+  "code": "M54.2",
+  "description": "Cervicalgia",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Cervicalgia",
+  "medicare": false
+ },
+ {
+  "code": "M54.51",
+  "description": "Low Back Pain",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Back",
+  "bodyPart": "Back",
+  "side": "",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M54.6",
+  "description": "Pain in thoracic spine",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M62.411",
+  "description": "Contracture of muscle, right shoulder",
+  "group": "Muscle spasm",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.412",
+  "description": "Contracture of muscle, left shoulder",
+  "group": "Muscle spasm",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.421",
+  "description": "Contracture of muscle, right upper arm",
+  "group": "Muscle spasm",
+  "subBody": "Upper Arm",
+  "bodyPart": "Upper Arm",
+  "side": "R",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.422",
+  "description": "Contracture of muscle, left upper arm",
+  "group": "Muscle spasm",
+  "subBody": "Upper Arm",
+  "bodyPart": "Upper Arm",
+  "side": "L",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.431",
+  "description": "Contracture of muscle, right forearm",
+  "group": "Muscle spasm",
+  "subBody": "Forearm",
+  "bodyPart": "Forearm",
+  "side": "R",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.432",
+  "description": "Contracture of muscle, left forearm",
+  "group": "Muscle spasm",
+  "subBody": "Forearm",
+  "bodyPart": "Forearm",
+  "side": "L",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.441",
+  "description": "Contracture of muscle, right hand",
+  "group": "Muscle spasm",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "R",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.442",
+  "description": "Contracture of muscle, left hand",
+  "group": "Muscle spasm",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "L",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.451",
+  "description": "Contracture of muscle, right thigh",
+  "group": "Muscle spasm",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "R",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.452",
+  "description": "Contracture of muscle, left thigh",
+  "group": "Muscle spasm",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "L",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.461",
+  "description": "Contracture of muscle, right lower leg",
+  "group": "Muscle spasm",
+  "subBody": "Lower Leg",
+  "bodyPart": "Lower Leg",
+  "side": "R",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.462",
+  "description": "Contracture of muscle, left lower leg",
+  "group": "Muscle spasm",
+  "subBody": "Lower Leg",
+  "bodyPart": "Lower Leg",
+  "side": "L",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.471",
+  "description": "Contracture of muscle, right ankle and foot",
+  "group": "Muscle spasm",
+  "subBody": "Ankle and Foot",
+  "bodyPart": "Ankle and Foot",
+  "side": "R",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.472",
+  "description": "Contracture of muscle, left ankle and foot",
+  "group": "Muscle spasm",
+  "subBody": "Ankle and Foot",
+  "bodyPart": "Ankle and Foot",
+  "side": "L",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.48",
+  "description": "Contracture of muscle, other site",
+  "group": "Muscle spasm",
+  "subBody": "Other Sites",
+  "bodyPart": "Other Sites",
+  "side": "",
+  "condition": "Contracture of muscle",
+  "medicare": false
+ },
+ {
+  "code": "M62.81",
+  "description": "Muscle weakness (generalized)",
+  "group": "Muscle spasm",
+  "subBody": "Muscle",
+  "bodyPart": "Muscle",
+  "side": "",
+  "condition": "Weakness",
+  "medicare": false
+ },
+ {
+  "code": "M62.830",
+  "description": "Muscle spasm of back",
+  "group": "Muscle spasm",
+  "subBody": "Back",
+  "bodyPart": "Back",
+  "side": "",
+  "condition": "Muscle spasm",
+  "medicare": false
+ },
+ {
+  "code": "M62.831",
+  "description": "Muscle spasm of calf",
+  "group": "Muscle spasm",
+  "subBody": "Calf",
+  "bodyPart": "Calf",
+  "side": "",
+  "condition": "Muscle spasm",
+  "medicare": false
+ },
+ {
+  "code": "M62.838",
+  "description": "Other muscle spasm",
+  "group": "Muscle spasm",
+  "subBody": "Other",
+  "bodyPart": "",
+  "side": "",
+  "condition": "Muscle spasm",
+  "medicare": false
+ },
+ {
+  "code": "M76.01",
+  "description": "Gluteal tendinitis, right hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "R",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.02",
+  "description": "Gluteal tendinitis, left hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "L",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.11",
+  "description": "Psoas tendinitis, right hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "R",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.12",
+  "description": "Psoas tendinitis, left hip",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "L",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.51",
+  "description": "Patellar tendinitis, right knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.52",
+  "description": "Patellar tendinitis, left knee",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.61",
+  "description": "Achilles tendinitis, right leg",
+  "group": "Lower Extremity",
+  "subBody": "Leg",
+  "bodyPart": "Leg",
+  "side": "R",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.62",
+  "description": "Achilles tendinitis, left leg",
+  "group": "Lower Extremity",
+  "subBody": "Leg",
+  "bodyPart": "Leg",
+  "side": "L",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.71",
+  "description": "Peroneal tendinitis, right leg",
+  "group": "Lower Extremity",
+  "subBody": "Leg",
+  "bodyPart": "Leg",
+  "side": "R",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.72",
+  "description": "Peroneal tendinitis, left leg",
+  "group": "Lower Extremity",
+  "subBody": "Leg",
+  "bodyPart": "Leg",
+  "side": "L",
+  "condition": "Tendinitis",
+  "medicare": false
+ },
+ {
+  "code": "M76.811",
+  "description": "Strain of other specified muscles, fascia and tendons at thigh level, right thigh",
+  "group": "Lower Extremity",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "M79.1",
+  "description": "Myalgia",
+  "group": "Other · not as primary",
+  "subBody": "Other",
+  "bodyPart": "",
+  "side": "",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.601",
+  "description": "Pain in right arm",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.602",
+  "description": "Pain in left arm",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.604",
+  "description": "Pain in right leg",
+  "group": "Lower Extremity",
+  "subBody": "Leg",
+  "bodyPart": "Leg",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.605",
+  "description": "Pain in left leg",
+  "group": "Lower Extremity",
+  "subBody": "Leg",
+  "bodyPart": "Leg",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.621",
+  "description": "Pain in right upper arm",
+  "group": "Upper Extremity",
+  "subBody": "Upper Arm",
+  "bodyPart": "Upper Arm",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.622",
+  "description": "Pain in left upper arm",
+  "group": "Upper Extremity",
+  "subBody": "Upper Arm",
+  "bodyPart": "Upper Arm",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.631",
+  "description": "Pain in right forearm",
+  "group": "Upper Extremity",
+  "subBody": "Forearm",
+  "bodyPart": "Forearm",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.632",
+  "description": "Pain in left forearm",
+  "group": "Upper Extremity",
+  "subBody": "Forearm",
+  "bodyPart": "Forearm",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.641",
+  "description": "Pain in right hand",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.642",
+  "description": "Pain in left hand",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.644",
+  "description": "Pain in right finger(s)",
+  "group": "Upper Extremity",
+  "subBody": "Fingers",
+  "bodyPart": "Fingers",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.645",
+  "description": "Pain in left finger(s)",
+  "group": "Upper Extremity",
+  "subBody": "Fingers",
+  "bodyPart": "Fingers",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.651",
+  "description": "Pain in right thigh",
+  "group": "Lower Extremity",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.652",
+  "description": "Pain in left thigh",
+  "group": "Lower Extremity",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.661",
+  "description": "Pain in right lower leg",
+  "group": "Lower Extremity",
+  "subBody": "Lower Leg",
+  "bodyPart": "Lower Leg",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.662",
+  "description": "Pain in left lower leg",
+  "group": "Lower Extremity",
+  "subBody": "Lower Leg",
+  "bodyPart": "Lower Leg",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.671",
+  "description": "Pain in right foot",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.672",
+  "description": "Pain in left foot",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.674",
+  "description": "Pain in right toe(s)",
+  "group": "Lower Extremity",
+  "subBody": "Toes",
+  "bodyPart": "Toes",
+  "side": "R",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.675",
+  "description": "Pain in left toe(s)",
+  "group": "Lower Extremity",
+  "subBody": "Toes",
+  "bodyPart": "Toes",
+  "side": "L",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M79.7",
+  "description": "Fibromyalgia",
+  "group": "Other · not as primary",
+  "subBody": "Other",
+  "bodyPart": "",
+  "side": "",
+  "condition": "Pain",
+  "medicare": false
+ },
+ {
+  "code": "M99.01",
+  "description": "Segmental and somatic dysfunction of cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.02",
+  "description": "Segmental and somatic dysfunction of thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.03",
+  "description": "Segmental and somatic dysfunction of lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.04",
+  "description": "Segmental and somatic dysfunction of sacral region",
+  "group": "Sacral and Sacrococcygeal",
+  "subBody": "Sacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.05",
+  "description": "Segmental and somatic dysfunction of pelvic region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.06",
+  "description": "Segmental and somatic dysfunction of lower extremity",
+  "group": "Lower Extremity",
+  "subBody": "Lower extremity",
+  "bodyPart": "Lower Extremity",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.07",
+  "description": "Segmental and somatic dysfunction of upper extremity",
+  "group": "Upper Extremity",
+  "subBody": "Upper extremity",
+  "bodyPart": "Upper Extremity",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.08",
+  "description": "Segmental and somatic dysfunction of rib cage",
+  "group": "Thoracic and Ribs",
+  "subBody": "Rib cage",
+  "bodyPart": "Ribs",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": true
+ },
+ {
+  "code": "M99.09",
+  "description": "Segmental and somatic dysfunction of abdomen and other regions",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Other sites",
+  "bodyPart": "Other sites",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.10",
+  "description": "Subluxation complex (vertebral) of head region",
+  "group": "Cervical",
+  "subBody": "Head",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.11",
+  "description": "Subluxation complex (vertebral) of cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.12",
+  "description": "Subluxation complex (vertebral) of thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.13",
+  "description": "Subluxation complex (vertebral) of lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.14",
+  "description": "Subluxation complex (vertebral) of sacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.15",
+  "description": "Subluxation complex (vertebral) of pelvic region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.18",
+  "description": "Subluxation complex (vertebral) of rib cage",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.19",
+  "description": "Subluxation complex (vertebral) of abdomen and other regions",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Abdomen and Other Regions",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.20",
+  "description": "Subluxation stenosis of neural canal of head region",
+  "group": "Cervical",
+  "subBody": "Head",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.21",
+  "description": "Subluxation stenosis of neural canal of cervical region",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.22",
+  "description": "Subluxation stenosis of neural canal of thoracic region",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.23",
+  "description": "Subluxation stenosis of neural canal of lumbar region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.24",
+  "description": "Subluxation stenosis of neural canal of sacral region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Sacral",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.25",
+  "description": "Subluxation stenosis of neural canal of pelvic region",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.28",
+  "description": "Subluxation stenosis of neural canal of rib cage",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "M99.29",
+  "description": "Subluxation stenosis of neural canal of abdomen and other regions",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Abdomen and Other Regions",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "Q76.2",
+  "description": "Congenital spondylolisthesis",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Spondylolisthesis",
+  "medicare": false
+ },
+ {
+  "code": "Q76.3",
+  "description": "Congenital scoliosis due to congenital bony malformation",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Spine",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Scoliosis",
+  "medicare": false
+ },
+ {
+  "code": "S03.4XXA",
+  "description": "Sprain of jaw, initial encounter",
+  "group": "TMJ",
+  "subBody": "Jaw",
+  "bodyPart": "Jaw",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S09.11XA",
+  "description": "Strain of muscle and tendon of head, initial encounter",
+  "group": "Cervical",
+  "subBody": "Head",
+  "bodyPart": "Head",
+  "side": "",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S13.110A",
+  "description": "Subluxation of C0/C1 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C0/C1",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.120A",
+  "description": "Subluxation of C1/C2 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C1/C2",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.130A",
+  "description": "Subluxation of C2/C3 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C2/C3",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.140A",
+  "description": "Subluxation of C3/C4 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C3/C4",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.150A",
+  "description": "Subluxation of C4/C5 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C4/C5",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.160A",
+  "description": "Subluxation of C5/C6 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C5/C6",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.170A",
+  "description": "Subluxation of C6/C7 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C6/C7",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.180A",
+  "description": "Subluxation of C7/T1 cervical vertebrae, initial encounter",
+  "group": "Cervical",
+  "subBody": "C7/T1",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S13.4XXA",
+  "description": "Sprain of ligaments of cervical spine, initial encounter",
+  "group": "Cervical",
+  "subBody": "Cervical",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S13.5XXA",
+  "description": "Sprain of thyroid region, initial encounter",
+  "group": "Cervical",
+  "subBody": "Thyroid Region",
+  "bodyPart": "Thyroid Region",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S13.8XXA",
+  "description": "Sprain of joints and ligaments of other parts of neck, initial encounter",
+  "group": "Cervical",
+  "subBody": "Neck",
+  "bodyPart": "Neck",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S16.1XXA",
+  "description": "Strain of muscle, fascia and tendon at neck level, initial encounter",
+  "group": "Cervical",
+  "subBody": "Neck",
+  "bodyPart": "Neck",
+  "side": "",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S23.110A",
+  "description": "Subluxation of T1/T2 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T1/T2",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.120A",
+  "description": "Subluxation of T2/T3 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T2/T3",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.122A",
+  "description": "Subluxation of T3/T4 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T3/T4",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.130A",
+  "description": "Subluxation of T4/T5 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T4/T5",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.132A",
+  "description": "Subluxation of T5/T6 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T5/T6",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.140A",
+  "description": "Subluxation of T6/T7 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T6/T7",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.142A",
+  "description": "Subluxation of T7/T8 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T7/T8",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.150A",
+  "description": "Subluxation of T8/T9 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T8/T9",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.152A",
+  "description": "Subluxation of T9/T10 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T9/T10",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.160A",
+  "description": "Subluxation of T10/T11 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T10/T11",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.162A",
+  "description": "Subluxation of T11/T12 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T11/T12",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.170A",
+  "description": "Subluxation of T12/L1 thoracic vertebra, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "T12/L1",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S23.3XXA",
+  "description": "Sprain of ligaments of thoracic spine, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thoracic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S23.41XA",
+  "description": "Sprain of ribs, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "Ribs",
+  "bodyPart": "Ribs",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S23.420A",
+  "description": "Sprain of sternoclavicular (joint) (ligament), initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "Sternoclavicular (joint) (ligament)",
+  "bodyPart": "Sternoclavicular (joint) (ligament)",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S23.421A",
+  "description": "Sprain of chondrosternal joint, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "Chondrosternal Joint",
+  "bodyPart": "Chondrosternal Joint",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S23.8XXA",
+  "description": "Sprain of other specified parts of thorax, initial encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thorax",
+  "bodyPart": "Thorax",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S23.8XXD",
+  "description": "Sprain of other specified parts of thorax, subs encounter",
+  "group": "Thoracic and Ribs",
+  "subBody": "Thorax",
+  "bodyPart": "Thorax",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S33.110A",
+  "description": "Subluxation of L1/L2 lumbar vertebra, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "L1/L2",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S33.120A",
+  "description": "Subluxation of L2/L3 lumbar vertebra, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "L2/L3",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S33.130A",
+  "description": "Subluxation of L3/L4 lumbar vertebra, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "L3/L4",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S33.140A",
+  "description": "Subluxation of L4/L5 lumbar vertebra, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "L4/L5",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S33.39X",
+  "description": "Dislocation of other part lumbar spine and pelvis, init encntr sublux",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S33.5XXA",
+  "description": "Sprain of ligaments of lumbar spine, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S33.5XXD",
+  "description": "Sprain of ligaments of lumbar spine, subs encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lumbar",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S33.6XXA",
+  "description": "Sprain of sacroiliac joint, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S33.8XXA",
+  "description": "Sprain of other parts of lumbar spine and pelvis, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Spine and Pelvis",
+  "side": "",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S39.011A",
+  "description": "Strain of muscle, fascia and tendon of abdomen, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Abdomen",
+  "bodyPart": "Abdomen",
+  "side": "",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S39.012A",
+  "description": "Strain of muscle, fascia and tendon of lower back, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Lower Back",
+  "bodyPart": "Lower Back",
+  "side": "",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S39.013A",
+  "description": "Strain of muscle, fascia and tendon of pelvis, initial encounter",
+  "group": "Lumbosacral and Pelvic",
+  "subBody": "Pelvic",
+  "bodyPart": "Pelvis",
+  "side": "",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S43.411A",
+  "description": "Sprain of right coracohumeral (ligament), initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.412A",
+  "description": "Sprain of left coracohumeral (ligament), initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.421A",
+  "description": "Sprain of right rotator cuff capsule, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.422A",
+  "description": "Sprain of left rotator cuff capsule, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.51XA",
+  "description": "Sprain of right acromioclavicular joint, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.52XA",
+  "description": "Sprain of left acromioclavicular joint, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.61XA",
+  "description": "Sprain of right sternoclavicular joint, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.62XA",
+  "description": "Sprain of left sternoclavicular joint, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.81XA",
+  "description": "Sprain of other specified parts of right shoulder girdle, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S43.82XA",
+  "description": "Sprain of other specified parts of left shoulder girdle, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S46.011A",
+  "description": "Strain of muscle(s) and tendon(s) of the rotator cuff of right shoulder, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.012A",
+  "description": "Strain of muscle(s) and tendon(s) of the rotator cuff of left shoulder, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder",
+  "bodyPart": "Shoulder",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.111A",
+  "description": "Strain of muscle, fascia and tendon of long head of biceps, right arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.112A",
+  "description": "Strain of muscle, fascia and tendon of long head of biceps, left arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.211A",
+  "description": "Strain of muscle, fascia and tendon of other parts of biceps, right arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.212A",
+  "description": "Strain of muscle, fascia and tendon of other parts of biceps, left arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.311A",
+  "description": "Strain of muscle, fascia and tendon of triceps, right arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.312A",
+  "description": "Strain of muscle, fascia and tendon of triceps, left arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Arm",
+  "bodyPart": "Arm",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.811A",
+  "description": "Strain of other muscles, fascia and tendons at shoulder and upper arm level, right arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder and Upper Arm",
+  "bodyPart": "Shouder and Upper Arm",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S46.812A",
+  "description": "Strain of other muscles, fascia and tendons at shoulder and upper arm level, left arm, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Shoulder and Upper Arm",
+  "bodyPart": "Shouder and Upper Arm",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S53.011A",
+  "description": "Anterior subluxation of right radial head, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S53.012A",
+  "description": "Anterior subluxation of left radial head, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S53.021A",
+  "description": "Posterior subluxation of right radial head, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S53.022A",
+  "description": "Posterior subluxation of left radial head, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S53.411A",
+  "description": "Radiohumeral (joint) sprain of right elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S53.412A",
+  "description": "Radiohumeral (joint) sprain of left elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S53.421A",
+  "description": "Ulnohumeral (joint) sprain of right elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S53.422A",
+  "description": "Ulnohumeral (joint) sprain of left elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S53.431A",
+  "description": "Radial collateral ligament sprain of right elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S53.432A",
+  "description": "Radial collateral ligament sprain of left elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S53.441A",
+  "description": "Ulnar collateral ligament sprain of right elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S53.442A",
+  "description": "Ulnar collateral ligament sprain of left elbow, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Elbow",
+  "bodyPart": "Elbow",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.011A",
+  "description": "Subluxation of distal radioulnar joint of right wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.012A",
+  "description": "Subluxation of distal radioulnar joint of left wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.021A",
+  "description": "Subluxation of radiocarpal joint of right wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.022A",
+  "description": "Subluxation of radiocarpal joint of left wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.031A",
+  "description": "Subluxation of midcarpal joint of right wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.032A",
+  "description": "Subluxation of midcarpal joint of left wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.041A",
+  "description": "Subluxation of carpometacarpal joint of right thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.042A",
+  "description": "Subluxation of carpometacarpal joint of left thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.051A",
+  "description": "Subluxation of other carpometacarpal joint of right hand, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.052A",
+  "description": "Subluxation of other carpometacarpal joint of left hand, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.061A",
+  "description": "Subluxation of metacarpal (bone), proximal end of right hand, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.062A",
+  "description": "Subluxation of metacarpal (bone), proximal end of left hand, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Hand",
+  "bodyPart": "Hand",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.071A",
+  "description": "Subluxation of distal end of right ulna, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ulna",
+  "bodyPart": "Ulna",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.072A",
+  "description": "Subluxation of distal end of left ulna, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ulna",
+  "bodyPart": "Ulna",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.111A",
+  "description": "Subluxation of metacarpophalangeal joint of right thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.112A",
+  "description": "Subluxation of metacarpophalangeal joint of left thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.131A",
+  "description": "Subluxation of proximal interphalangeal joint of right thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.132A",
+  "description": "Subluxation of proximal interphalangeal joint of left thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.141A",
+  "description": "Subluxation of distal interphalangeal joint of right thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.142A",
+  "description": "Subluxation of distal interphalangeal joint of left thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.210A",
+  "description": "Subluxation of metacarpophalangeal joint of right index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.211A",
+  "description": "Subluxation of metacarpophalangeal joint of left index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.212A",
+  "description": "Subluxation of metacarpophalangeal joint of right middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.213A",
+  "description": "Subluxation of metacarpophalangeal joint of left middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.214A",
+  "description": "Subluxation of metacarpophalangeal joint of right ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.215A",
+  "description": "Subluxation of metacarpophalangeal joint of left ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.216A",
+  "description": "Subluxation of metacarpophalangeal joint of right little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.217A",
+  "description": "Subluxation of metacarpophalangeal joint of left little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.230A",
+  "description": "Subluxation of proximal interphalangeal joint of right index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.231A",
+  "description": "Subluxation of proximal interphalangeal joint of left index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.232A",
+  "description": "Subluxation of proximal interphalangeal joint of right middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.233A",
+  "description": "Subluxation of proximal interphalangeal joint of left middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.234A",
+  "description": "Subluxation of proximal interphalangeal joint of right ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.235A",
+  "description": "Subluxation of proximal interphalangeal joint of left ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.236A",
+  "description": "Subluxation of proximal interphalangeal joint of right little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.237A",
+  "description": "Subluxation of proximal interphalangeal joint of left little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.240A",
+  "description": "Subluxation of distal interphalangeal joint of right index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.241A",
+  "description": "Subluxation of distal interphalangeal joint of left index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.242A",
+  "description": "Subluxation of distal interphalangeal joint of right middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.243A",
+  "description": "Subluxation of distal interphalangeal joint of left middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.244A",
+  "description": "Subluxation of distal interphalangeal joint of right ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.245A",
+  "description": "Subluxation of distal interphalangeal joint of left ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.246A",
+  "description": "Subluxation of distal interphalangeal joint of right little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.247A",
+  "description": "Subluxation of distal interphalangeal joint of left little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S63.511A",
+  "description": "Sprain of carpal joint of right wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.512A",
+  "description": "Sprain of carpal joint of left wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.521A",
+  "description": "Sprain of radiocarpal joint of right wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.522A",
+  "description": "Sprain of radiocarpal joint of left wrist, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist",
+  "bodyPart": "Wrist",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.621A",
+  "description": "Sprain of interphalangeal joint of right thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.622A",
+  "description": "Sprain of interphalangeal joint of left thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.630A",
+  "description": "Sprain of interphalangeal joint of right index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.631A",
+  "description": "Sprain of interphalangeal joint of left index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.632A",
+  "description": "Sprain of interphalangeal joint of right middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.633A",
+  "description": "Sprain of interphalangeal joint of left middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.634A",
+  "description": "Sprain of interphalangeal joint of right ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.635A",
+  "description": "Sprain of interphalangeal joint of left ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.636A",
+  "description": "Sprain of interphalangeal joint of right little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.637A",
+  "description": "Sprain of interphalangeal joint of left little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.641A",
+  "description": "Sprain of metacarpophalangeal joint of right thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.642A",
+  "description": "Sprain of metacarpophalangeal joint of left thumb, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Thumb",
+  "bodyPart": "Thumb",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.650A",
+  "description": "Sprain of metacarpophalangeal joint of right index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.651A",
+  "description": "Sprain of metacarpophalangeal joint of left index finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Index Finger",
+  "bodyPart": "Index Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.652A",
+  "description": "Sprain of metacarpophalangeal joint of right middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.653A",
+  "description": "Sprain of metacarpophalangeal joint of left middle finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Middle Finger",
+  "bodyPart": "Middle Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.654A",
+  "description": "Sprain of metacarpophalangeal joint of right ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.655A",
+  "description": "Sprain of metacarpophalangeal joint of left ring finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Ring Finger",
+  "bodyPart": "Ring Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.656A",
+  "description": "Sprain of metacarpophalangeal joint of right little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.657A",
+  "description": "Sprain of metacarpophalangeal joint of left little finger, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Little Finger",
+  "bodyPart": "Little Finger",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.8X1A",
+  "description": "Sprain of other part of right wrist and hand, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist and Hand",
+  "bodyPart": "Wrist and Hand",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S63.8X2A",
+  "description": "Sprain of other part of left wrist and hand, initial encounter",
+  "group": "Upper Extremity",
+  "subBody": "Wrist and Hand",
+  "bodyPart": "Wrist and Hand",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S73.111A",
+  "description": "Iliofemoral ligament sprain of right hip, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S73.112A",
+  "description": "Iliofemoral ligament sprain of left hip, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S73.121A",
+  "description": "Ischiocapsular ligament sprain of right hip, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S73.122A",
+  "description": "Ischiocapsular ligament sprain of left hip, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S76.011A",
+  "description": "Strain of muscle, fascia and tendon of right hip, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S76.012A",
+  "description": "Strain of muscle, fascia and tendon of left hip, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Hip",
+  "bodyPart": "Hip",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S76.812",
+  "description": "Strain of other specified muscles, fascia and tendons at thigh level, left thigh",
+  "group": "Lower Extremity",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S76.911A",
+  "description": "Strain of unspecified muscles, fascia and tendons at thigh level, right thigh, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S76.912A",
+  "description": "Strain of unspecified muscles, fascia and tendons at thigh level, left thigh, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Thigh",
+  "bodyPart": "Thigh",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S83.011A",
+  "description": "Lateral subluxation of right patella, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.012A",
+  "description": "Lateral subluxation of left patella, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.111A",
+  "description": "Anterior subluxation of proximal end of tibia, right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.112A",
+  "description": "Anterior subluxation of proximal end of tibia, left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.121A",
+  "description": "Posterior subluxation of proximal end of tibia, right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.122A",
+  "description": "Posterior subluxation of proximal end of tibia, left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.131A",
+  "description": "Medial subluxation of proximal end of tibia, right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.132A",
+  "description": "Medial subluxation of proximal end of tibia, left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.141A",
+  "description": "Lateral subluxation of proximal end of tibia, right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.142A",
+  "description": "Lateral subluxation of proximal end of tibia, left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Subluxation",
+  "medicare": false
+ },
+ {
+  "code": "S83.411A",
+  "description": "Sprain of medial collateral ligament of right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.412A",
+  "description": "Sprain of medial collateral ligament of left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.421A",
+  "description": "Sprain of lateral collateral ligament of right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.422A",
+  "description": "Sprain of lateral collateral ligament of left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.511A",
+  "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.512A",
+  "description": "Sprain of anterior cruciate ligament of left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.521A",
+  "description": "Sprain of posterior cruciate ligament of right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.522A",
+  "description": "Sprain of posterior cruciate ligament of left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.61XA",
+  "description": "Sprain of the superior tibiofibular joint and ligament, right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.62XA",
+  "description": "Sprain of the superior tibiofibular joint and ligament, left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.8X1A",
+  "description": "Sprain of other specified parts of right knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S83.8X2A",
+  "description": "Sprain of other specified parts of left knee, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Knee",
+  "bodyPart": "Knee",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S86.011A",
+  "description": "Strain of right Achilles tendon, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Achilles Tendon",
+  "bodyPart": "Achilles Tendon",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S86.012A",
+  "description": "Strain of left Achilles tendon, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Achilles Tendon",
+  "bodyPart": "Achilles Tendon",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S86.811A",
+  "description": "Strain of other muscle(s) and tendon(s) at lower leg level, right leg, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Lower Leg",
+  "bodyPart": "Lower leg",
+  "side": "R",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S86.812A",
+  "description": "Strain of other muscle(s) and tendon(s) at lower leg level, left leg, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Lower Leg",
+  "bodyPart": "Lower leg",
+  "side": "L",
+  "condition": "Strain",
+  "medicare": false
+ },
+ {
+  "code": "S93.411A",
+  "description": "Sprain of calcaneofibular ligament of right ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.412A",
+  "description": "Sprain of calcaneofibular ligament of left ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.421A",
+  "description": "Sprain of deltoid ligament of right ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.422A",
+  "description": "Sprain of deltoid ligament of left ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.431A",
+  "description": "Sprain of tibiofibular ligament of right ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.432A",
+  "description": "Sprain of tibiofibular ligament of left ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.491A",
+  "description": "Sprain of other ligament of right ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.492A",
+  "description": "Sprain of other ligament of left ankle, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Ankle",
+  "bodyPart": "Ankle",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.611A",
+  "description": "Sprain of tarsal ligament of right foot, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.612A",
+  "description": "Sprain of tarsal ligament of left foot, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.621A",
+  "description": "Sprain of tarsometatarsal ligament of right foot, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S93.622A",
+  "description": "Sprain of tarsometatarsal ligament of left foot, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S96.811A",
+  "description": "Sprain of other specified muscles and tendons at ankle and foot level, right foot, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "R",
+  "condition": "Sprain",
+  "medicare": false
+ },
+ {
+  "code": "S96.812A",
+  "description": "Sprain of other specified muscles and tendons at ankle and foot level, left foot, initial encounter",
+  "group": "Lower Extremity",
+  "subBody": "Foot",
+  "bodyPart": "Foot",
+  "side": "L",
+  "condition": "Sprain",
+  "medicare": false
+ }
+]

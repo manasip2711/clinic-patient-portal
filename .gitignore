@@ -1,0 +1,75 @@
+# ----------------------------
+# OS / SYSTEM FILES
+# ----------------------------
+.DS_Store
+Thumbs.db
+*.sw?
+
+# ----------------------------
+# EDITORS / IDE
+# ----------------------------
+.vscode/
+.idea/
+**/.vs/
+*.user
+*.suo
+*.sln.docstates
+*.ntvs*
+*.njsproj
+*.DotSettings.user
+
+# ----------------------------
+# LOG FILES
+# ----------------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ----------------------------
+# ENV / LOCAL CONFIG (never commit secrets)
+# ----------------------------
+**/.env*
+*.local
+**/appsettings.Development.json
+**/appsettings.local.json
+
+# ----------------------------
+# .NET BUILD OUTPUT (CRITICAL)
+# ----------------------------
+**/bin/
+**/obj/
+TestResults/
+[Rr]elease/
+[Pp]ublish/
+
+# ----------------------------
+# NODE / FRONTEND BUILD OUTPUT
+# ----------------------------
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/build/
+.eslintcache
+.stylelintcache
+
+# ----------------------------
+# RESHARPER / WEB CACHES
+# ----------------------------
+_ReSharper*/
+
+# Demo Credentials (Ignore)
+readmemy.md
+CREDENTIALS.md
+# ----------------------------
+# DOCKER LOCAL OVERRIDES
+# ----------------------------
+docker-compose.override.yml.env
+
+# Keep the example env file in git
+!**/.env.example
+
+**/App_Data/

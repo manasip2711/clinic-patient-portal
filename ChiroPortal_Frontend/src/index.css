@@ -1,0 +1,316 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Same guide font, bundled as an asset without a new dependency. */
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+    src: url("/fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");
+}
+
+/* The supplied UI guide is the source for these shared design tokens.
+   Tailwind's matching aliases remain in tailwind.config.js. */
+:root {
+    --navy-800: #0F2747;
+    --navy-900: #0B1F3A;
+    --red-600: #C8102E;
+    --ink: #1A2433;
+    --text-2: #3B4556;
+    --muted: #5B6576;
+    --surface: #F5F7FA;
+    --surface-2: #EEF2F8;
+    --border: #E5E8EE;
+    --border-strong: #D5DAE3;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-5: 48px;
+    --space-6: 72px;
+    --space-7: 96px;
+    --radius-nav: 8px;
+    --radius-button: 10px;
+    --radius-card: 16px;
+    --radius-panel: 24px;
+}
+
+@layer base {
+    body {
+        @apply bg-white text-ink font-sans antialiased;
+        line-height: 1.6;
+    }
+
+    h1,
+    h2,
+    h3 {
+        @apply text-navy-800 tracking-tight;
+    }
+
+    :focus-visible {
+        @apply outline outline-2 outline-offset-2 outline-navy-800;
+    }
+}
+
+@layer components {
+
+    /* Page width: 1248px content, 16px side gutters on phones */
+    .container-page {
+        width: min(1248px, calc(100% - 32px));
+        margin-inline: auto;
+    }
+
+    /* Buttons */
+    .btn {
+        @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] px-6 text-[15px] font-semibold transition-colors;
+    }
+
+    .btn-primary {
+        @apply btn bg-brand text-white hover:bg-brand-dark;
+    }
+
+    .btn-navy {
+        @apply btn bg-navy-800 text-white hover:bg-navy-700;
+    }
+
+    .btn-outline {
+        @apply btn border border-line-strong text-navy-800 hover:bg-surface;
+    }
+
+    /* Small red label above headings */
+    .eyebrow {
+        @apply text-[13px] font-semibold uppercase tracking-[2px] text-brand;
+    }
+
+    /* Cards */
+    .card {
+        @apply rounded-2xl border border-line bg-white;
+    }
+
+    /* Inputs */
+    .input {
+        @apply h-12 w-full rounded-[10px] border border-line-strong bg-white px-3.5 text-[15px] text-ink;
+    }
+}
+
+
+.information-page, .compact-page { display: flex; flex-direction: column; gap: 16px; min-height: 0; }
+.information-page > h1, .page-heading h1, .sign-in-card h1 { font-size: clamp(28px, 3.5vw, 48px); line-height: 1.15; font-weight: 700; }
+.information-page > .eyebrow { margin-bottom: -8px; }
+.page-heading { display: flex; flex-direction: column; gap: 6px; }
+.page-heading > p:last-child { color: var(--muted); font-size: 15px; line-height: 24px; }
+.information-stack { display: flex; flex-direction: column; gap: 16px; font-size: 15px; line-height: 24px; color: var(--text-2); min-width: 0; }
+.information-stack h2 { color: var(--navy-800); font-size: 24px; font-weight: 700; line-height: 32px; }
+.information-stack h3 { font-size: 20px; font-weight: 700; line-height: 28px; }
+.lead-text { font-size: 17px; line-height: 26px; max-width: 720px; }
+.information-card { display: flex; flex-direction: column; gap: 8px; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); min-width: 0; }
+.information-card > svg { color: var(--navy-800); }
+.contact-cards, .payment-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+/* Contact Us: 2 x 2 cards on every screen (Call | Email, Address | Location) */
+.contact-cards.contact-cards-2x2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Phones: smaller cards, no icons, so the 2 x 2 fits on one screen */
+@media (max-width: 640px) { .site-layout .contact-cards-2x2 { gap: 8px; } .site-layout .contact-cards-2x2 .information-card { padding: 10px; gap: 2px; } .site-layout .contact-cards-2x2 .information-card > svg { display: none; } .site-layout .contact-cards-2x2 .information-card h2 { font-size: 16px; line-height: 20px; } .site-layout .contact-cards-2x2 .information-card span { font-size: 14px; line-height: 19px; overflow-wrap: anywhere; } }
+.payment-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+a.information-card:hover { background: var(--surface-2); border-color: var(--border-strong); }
+.text-link { color: var(--navy-800); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.hours-list { width: 100%; max-width: 700px; }
+.hours-list > div { display: flex; justify-content: space-between; gap: 8px 24px; border-bottom: 1px solid var(--border); padding: 8px 12px; }
+.hours-list .is-today { background: var(--surface-2); border-radius: 8px; font-weight: 700; }
+.hours-list dt span { margin-left: 12px; font-size: 12px; }
+/* Wider screens: the week in two columns (Mon-Thu, Fri-Sun) so all the hours fit on one page */
+@media (min-width: 900px) { .hours-list { display: grid; grid-auto-flow: column; grid-template-rows: repeat(4, auto); column-gap: 32px; max-width: 900px; } }
+.about-grid { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; }
+/* About Doctor: the full bio, one section (or piece of a long section) per block */
+.bio-section { display: flex; flex-direction: column; gap: 2px; color: var(--text-2); font-size: 16px; line-height: 24px; }
+.bio-section h2 { margin-bottom: 4px; color: var(--navy-800); font-size: 20px; line-height: 28px; font-weight: 700; }
+.bio-gap-before { margin-top: 12px; }
+/* Mission page: just the mission statement, large and easy to read */
+.mission-statement { max-width: 900px; color: var(--text-2); font-size: clamp(17px, 2.6dvh, 22px); line-height: 1.6; }
+/* Very short screens (e.g. iPhone SE): slightly smaller so the whole statement fits without scrolling */
+@container page-space (max-height: 360px) { .mission-statement { font-size: 14px; line-height: 1.45; } }
+.about-photo { width: 100%; height: 320px; border-radius: var(--radius-card); object-fit: cover; object-position: 50% 20%; }
+.credential-list { display: flex; flex-direction: column; gap: 8px; }
+.credential-list > div { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; }
+.credential-list dt { font-weight: 700; color: var(--navy-800); }
+.section-panels { display: flex; flex-direction: column; gap: 16px; }
+.panel-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.panel-controls button { min-height: 44px; padding: 8px 16px; border: 1px solid var(--border-strong); border-radius: var(--radius-nav); color: var(--navy-800); font-size: 14px; font-weight: 600; }
+.panel-controls button[aria-pressed="true"] { color: white; background: var(--navy-800); border-color: var(--navy-800); }
+.compact-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.full-width { grid-column: 1 / -1; }
+.inline-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+/* A phone number shown as plain text on computers (see components/PhoneNumber.jsx) */
+.phone-text { color: var(--navy-800); font-weight: 700; }
+.condition-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.condition-list li { padding: 8px 12px; border-radius: var(--radius-nav); background: var(--surface-2); font-size: 14px; }
+/* Services > Common concerns: all conditions in one grid so they stay on one page */
+.condition-panel { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.condition-panel > h2 { font-size: 22px; line-height: 28px; font-weight: 700; }
+/* Services > Your care plan: the 4 steps in a 2 x 2 grid (on every screen) so they stay on one page */
+.process-list.plan-grid { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.condition-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; }
+@media (max-width: 640px) { .condition-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.process-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.process-list li { display: flex; align-items: flex-start; gap: 12px; }
+.sign-in-view { display: flex; justify-content: center; padding: 8px 0; }
+.sign-in-card { display: flex; flex-direction: column; gap: 12px; padding: 16px 24px; width: 100%; max-width: 480px; }
+.sign-in-card h1 { margin-block: 4px; font-size: 32px; }
+.sign-in-card p { color: var(--muted); font-size: 14px; line-height: 20px; }
+.sign-in-card .eyebrow { font-size: 11px; line-height: 16px; }
+.sign-in-card label { gap: 6px; font-size: 14px; line-height: 22px; }
+.sign-in-card .input, .sign-in-card button { min-height: 44px; height: 44px; }
+.view-location .clinic-map iframe { height: 144px; flex: none; }
+.sign-in-card .account-help { font-size: 13px; }
+.account-help a { color: var(--navy-800); text-decoration: underline; }
+/* Sign in: "If you need help signing up please call the office at ..." (a plain message, never hidden on small screens) */
+.signup-help-text { color: var(--text-2); font-size: 15px; line-height: 22px; }
+.signup-help-text a, .signup-help-text span { color: var(--navy-800); white-space: nowrap; }
+.site-layout .sign-in-help .signup-help-text a { display: inline; min-height: 0; }
+.form-error, .sign-in-card .form-error { padding: 12px; border-radius: var(--radius-nav); background: #FCEEF0; color: #9E0C24; font-size: 14px; line-height: 22px; }
+/* Sign in: the "Invalid email or password" message replaces the intro line and is never hidden, even on short screens */
+.site-layout .sign-in-card > div:first-child > p.form-error { display: block; padding: 6px 10px; margin-top: 4px; font-weight: 600; }
+/* Password reset pages */
+.form-success, .sign-in-card .form-success { padding: 10px 12px; border-radius: var(--radius-nav); background: #E3F3E9; color: #14532D; font-size: 15px; line-height: 22px; }
+.site-layout .sign-in-card > div:first-child > p.form-success { display: block; margin-top: 4px; }
+.sign-in-card .password-label-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.sign-in-card .forgot-password-link { color: var(--navy-800); font-size: 14px; font-weight: 600; text-decoration: underline; white-space: nowrap; }
+.session-status { padding: 24px; color: var(--navy-800); }
+.booking-form { display: flex; flex-direction: column; gap: 16px; padding: 24px; max-width: 800px; }
+.booking-progress { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+.booking-progress span { color: var(--muted); font-size: 13px; }
+.booking-progress h2 { font-size: 20px; font-weight: 700; line-height: 28px; }
+.booking-fields { display: flex; flex-direction: column; gap: 16px; color: var(--text-2); font-size: 14px; line-height: 22px; }
+.booking-fields fieldset { min-width: 0; }
+.booking-fields legend { color: var(--navy-800); font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+.visit-type-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.visit-type-buttons button { min-height: 48px; border: 1px solid var(--border-strong); border-radius: var(--radius-button); padding: 8px; color: var(--navy-800); }
+.visit-type-buttons button[aria-pressed="true"] { background: var(--surface-2); border: 2px solid var(--navy-800); font-weight: 700; }
+.booking-days { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+.booking-days button { display: flex; align-items: center; flex-direction: column; padding: 8px 4px; border: 1px solid var(--border-strong); border-radius: var(--radius-button); color: var(--navy-800); font-size: 12px; line-height: 18px; }
+.booking-days strong { font-size: 20px; line-height: 24px; }
+.booking-days button[aria-pressed="true"] { background: var(--navy-800); border-color: var(--navy-800); color: white; }
+.booking-actions { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--border); padding-top: 16px; }
+.booking-summary { display: grid; gap: 8px; }
+.booking-summary > div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; }
+.booking-summary dt { color: var(--navy-800); font-weight: 700; }
+.booking-fields h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.booking-confirmation { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 32px; text-align: center; max-width: 800px; }
+.booking-confirmation h2 { font-size: 28px; font-weight: 700; }
+.view-appointments table { min-width: 0; table-layout: fixed; }
+.view-appointments th, .view-appointments td { padding: 12px; overflow-wrap: anywhere; }
+.view-appointments td button { padding-inline: 8px; }
+
+@media (max-width: 767px) {
+  .information-page, .compact-page { gap: 12px; }
+  .information-stack { gap: 12px; font-size: 14px; line-height: 22px; }
+  .information-stack h2 { font-size: 20px; line-height: 28px; }
+  .information-card { padding: 16px; }
+  .lead-text { font-size: 15px; line-height: 24px; }
+  .information-page > h1, .page-heading h1, .sign-in-card h1 { font-size: 28px; }
+  .contact-cards, .payment-cards { grid-template-columns: 1fr; gap: 12px; }
+  .about-grid { grid-template-columns: 1fr; gap: 16px; }
+  .about-photo { width: 104px; height: 140px; }
+  .compact-form-grid { grid-template-columns: 1fr; gap: 12px; }
+  .panel-controls { gap: 6px; }
+  .panel-controls button { padding-inline: 10px; font-size: 12px; flex: 1; }
+  .sign-in-card { padding: 16px; gap: 12px; }
+  .sign-in-view { padding: 0; }
+  .sign-in-card .eyebrow { font-size: 11px; }
+  .booking-form { padding: 16px; gap: 12px; }
+  .booking-fields { gap: 12px; }
+  .booking-days { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .booking-days button { flex-direction: row; justify-content: center; gap: 4px; min-height: 44px; }
+  .booking-days strong { font-size: 16px; }
+  .booking-days span:last-child { display: none; }
+  .booking-actions .btn-primary { padding-inline: 12px; font-size: 13px; }
+  .process-list { grid-template-columns: 1fr; }
+  .view-appointments th, .view-appointments td { padding: 8px; font-size: 12px; }
+  .view-appointments td .flex { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
+
+/* Hide the browser's own "reveal password" eye (Microsoft Edge / Windows). Our Show / Hide button does this job,
+   otherwise patients see two eye icons in the password box. */
+input[type='password']::-ms-reveal,
+input[type='password']::-ms-clear { display: none; }
+
+
+/* Insurance page. 1) "Running train": every company we accept slides slowly from right to left (stops on hover,
+   focus or Pause; stands still and wraps for visitors who ask their device for less motion).
+   2) The In-Network plans as a row of logos, all on one page. */
+.insurance-intro { font-size: clamp(16px, 2.4dvh, 20px); }
+.insurance-train { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.insurance-train-window { flex: 1; min-width: 0; overflow: hidden; border-radius: var(--radius-card); background: white; border: 1px solid var(--border); padding: 8px 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+.insurance-train-track { display: flex; width: max-content; animation: insurance-train linear infinite; }
+.insurance-train-window:hover .insurance-train-track, .insurance-train-window:focus .insurance-train-track, .insurance-train.is-paused .insurance-train-track { animation-play-state: paused; }
+@keyframes insurance-train { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.insurance-train-row { display: flex; gap: 12px; margin: 0; padding: 0 6px; list-style: none; }
+.insurance-train-item { display: flex; align-items: center; justify-content: center; flex: none; height: clamp(64px, 10dvh, 84px); padding: 0 18px; border-radius: 12px; background: var(--surface); white-space: nowrap; }
+.insurance-train-item img { height: 80%; width: auto; max-width: 180px; object-fit: contain; }
+.insurance-train-item .insurance-plan-name { font-size: clamp(16px, 2.3dvh, 20px); font-weight: 700; color: var(--navy-800); }
+.insurance-train-item.has-logo { flex-direction: column; gap: 2px; padding: 4px 18px; }
+.insurance-train-item.has-logo img { height: auto; max-height: calc(100% - 22px); min-height: 0; flex: 1; }
+.insurance-train-item.has-logo .insurance-plan-name { font-size: 14px; font-weight: 600; line-height: 1.2; }
+.insurance-train-pause { display: inline-flex; align-items: center; gap: 6px; flex: none; min-height: 48px; padding: 0 14px; border: 2px solid var(--navy-800); border-radius: var(--radius-button); background: white; color: var(--navy-800); font-size: 16px; font-weight: 700; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) {
+  .insurance-train-track { animation: none; width: auto; }
+  .insurance-train-track > ul[aria-hidden] { display: none; }
+  .insurance-train-row { flex-wrap: wrap; justify-content: center; }
+  .insurance-train-pause { display: none; }
+}
+.in-network { display: flex; flex-direction: column; gap: 10px; }
+.in-network h2 { font-size: clamp(18px, 2.6dvh, 24px); line-height: 1.25; }
+.in-network-logos { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+@media (max-width: 900px) { .in-network-logos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; } }
+.in-network-logo { display: flex; align-items: center; justify-content: center; height: clamp(64px, 12dvh, 120px); padding: 8px; border: 1px solid var(--border); border-radius: var(--radius-card); background: white; min-width: 0; }
+.in-network-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.in-network-logo .insurance-plan-name { font-size: 16px; font-weight: 700; color: var(--navy-800); text-align: center; }
+@media (max-width: 640px) { .insurance-train-pause { padding: 0 10px; font-size: 14px; } .in-network-logo { height: 64px; padding: 6px; } }
+
+/* Insurance page, "Payment" tab: the intro, then the accepted payment methods (4 per row, 2 on phones), all on one page.
+   Each method is one short row: icon (or logo) on the left, name and note on the right. */
+.payment-intro { display: flex; flex-direction: column; gap: 2px; font-size: clamp(15px, 2.3dvh, 20px); line-height: 1.35; }
+.payment-methods { display: flex; flex-direction: column; gap: 8px; }
+.payment-methods h2 { font-size: clamp(18px, 2.6dvh, 24px); line-height: 1.25; }
+.payment-methods ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+@media (max-width: 700px) { .payment-methods ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; } }
+.payment-method { display: flex; align-items: center; gap: 12px; height: clamp(48px, 9dvh, 96px); padding: 6px 14px; border: 1px solid var(--border); border-radius: var(--radius-card); background: white; min-width: 0; }
+.payment-method-logo { flex: none; width: clamp(56px, 9dvh, 84px); height: clamp(26px, 4.4dvh, 38px); object-fit: contain; }
+.payment-method-icon { flex: none; color: var(--navy-800); }
+.payment-method-text { display: flex; flex-direction: column; min-width: 0; }
+.payment-method-name { font-size: clamp(15px, 2.3dvh, 19px); font-weight: 700; line-height: 1.2; color: var(--navy-800); }
+.payment-method-note { font-size: clamp(12px, 1.8dvh, 15px); line-height: 1.2; color: var(--text-2); }
+@media (max-width: 640px) { .payment-method { height: 58px; padding: 4px 8px; gap: 6px; } .payment-method-icon { width: 22px; height: 22px; } .payment-method-logo { width: 48px; height: 22px; } .payment-method-name { font-size: 14px; } .payment-method-note { font-size: 12px; } }
+/* Equipment page: recommended products, 3 per row (1 on phones). Name + "Purchase Now" link to Amazon. */
+.equipment-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+@media (max-width: 700px) { .equipment-row { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
+.equipment-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: clamp(52px, 8dvh, 72px); padding: 8px 14px; border: 1px solid var(--border); border-radius: var(--radius-card); background: white; min-width: 0; }
+.equipment-name { font-size: clamp(15px, 2.2dvh, 18px); font-weight: 700; line-height: 1.25; color: var(--navy-800); overflow-wrap: anywhere; }
+.equipment-link { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; white-space: nowrap; font-weight: 700; }
+
+/* Payment page (left menu): one card per office */
+.payment-offices { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.payment-offices > li { display: flex; flex-direction: column; gap: 8px; }
+
+/* Contact Us: three small cards on the left, the "Location & directions" card with a small fixed map
+   (same view as the home page) fills the right side */
+.contact-cards.contact-cards-map { grid-auto-rows: minmax(0, auto); gap: 12px; }
+.contact-cards-map > .information-card:not(.contact-map-card) { display: grid; grid-template-columns: 26px minmax(0, 1fr); align-content: center; column-gap: 12px; row-gap: 2px; padding: clamp(10px, 2dvh, 18px) 18px; }
+.contact-cards-map > .information-card:not(.contact-map-card) > svg { grid-row: 1 / span 2; align-self: start; margin-top: 3px; }
+.contact-map-card { grid-column: 2; grid-row: 1 / span 3; padding: 12px; gap: 6px; }
+.contact-map-card h2 { padding-inline: 4px; }
+.contact-map-card .clinic-map { flex: 1; min-height: 120px; }
+.contact-map-card .clinic-map iframe { flex: 1; height: 0; min-height: 0; }
+.contact-map-card .map-caption { justify-content: flex-end; padding: 6px 8px; }
+/* Phones: Call | Email on top, then Address, then the map across the full width */
+@media (max-width: 640px) {
+  .site-layout .contact-cards-map > .information-card:not(.contact-map-card) { display: flex; flex-direction: column; padding: 10px; }
+  .site-layout .contact-cards-map > .information-card:nth-child(3) { grid-column: 1 / -1; }
+  .contact-map-card { grid-column: 1 / -1; grid-row: auto; }
+  .contact-map-card .clinic-map { min-height: 180px; }
+}

@@ -1,0 +1,65 @@
+@host = http://localhost:5223
+
+### Connectivity check
+GET {{host}}/api/ping
+
+### Public data
+GET {{host}}/api/services
+
+###
+GET {{host}}/api/hours
+
+###
+GET {{host}}/api/insurance-plans
+
+###
+GET {{host}}/api/appointments/slots?date=2026-10-12
+
+### Request an appointment (public)
+POST {{host}}/api/appointments
+Content-Type: application/json
+
+{
+  "fullName": "Test Patient",
+  "phone": "281-555-0100",
+  "date": "2026-10-12",
+  "time": "10:30:00",
+  "visitType": "NewPatient"
+}
+
+### Staff login (use the SeedAdmin values from your .env)
+# @name login
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@chiroportal.local",
+  "password": "YOUR_ADMIN_PASSWORD"
+}
+
+### Staff: list appointment requests
+GET {{host}}/api/appointments
+Authorization: Bearer {{login.response.body.token}}
+
+### Doctor: patient list for a clinic date (ADMIN)
+GET {{host}}/api/doctor/patient-list?date=2026-11-09
+Authorization: Bearer {{login.response.body.token}}
+
+### Doctor: check a patient in (replace 1 with the patient's user id)
+POST {{host}}/api/doctor/patients/1/check-in
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{}
+
+### Doctor: open a visit's chart (replace 1 with the visit id returned by check-in)
+GET {{host}}/api/doctor/visits/1/chart
+Authorization: Bearer {{login.response.body.token}}
+
+### Doctor: recordings for a patient
+GET {{host}}/api/doctor/patients/1/recordings
+Authorization: Bearer {{login.response.body.token}}
+
+### Doctor: search the full ICD-10 list
+GET {{host}}/api/doctor/reference/diagnosis-codes/search?q=ankle sprain
+Authorization: Bearer {{login.response.body.token}}

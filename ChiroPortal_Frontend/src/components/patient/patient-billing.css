@@ -1,0 +1,112 @@
+.patient-bill { color: #1a2433; font-size: clamp(17px, 1.2vw + 8px, 21px); line-height: 1.55; }
+.bill-scroll { display: flex; flex: 1; min-height: 0; flex-direction: column; align-items: stretch; gap: 16px; overflow: auto; padding: 4px; }
+.bill-scroll > button, .bill-sign > button { align-self: start; }
+.report-choices {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 40px);
+  padding: clamp(6px, 1.5vw, 22px);
+}
+.report-choices > button {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: clamp(12px, 2dvh, 24px);
+  padding: 20px;
+  border: 2px solid #c4cedb;
+  border-radius: 20px;
+  background: white;
+  color: #0f2747;
+  font-size: clamp(24px, 2.5vw, 38px);
+  font-weight: 700;
+  line-height: 1.18;
+}
+.report-choices svg { width: clamp(48px, 6vw, 82px); height: auto; stroke-width: 1.5; }
+.report-choices > button:hover, .report-choices > button:focus-visible { border-color: #0f2747; background: #f5f7fa; }
+@media (max-width: 600px) {
+  .report-choices { grid-template-columns: 1fr; }
+}
+.bill-panel, .bill-summary { padding: clamp(16px, 2vw, 28px); border: 2px solid #d5dae3; border-radius: 16px; background: white; }
+.bill-panel { display: grid; gap: 12px; }
+.bill-panel h2, .bill-summary h2 { display: flex; align-items: center; gap: 10px; color: #0f2747; font-size: 1.35rem; font-weight: 750; }
+.bill-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; background: #f5f7fa; border-left: 6px solid #0f2747; align-items: center; }
+.bill-summary strong { display: block; color: #0f2747; font-size: clamp(32px, 3.5vw, 46px); line-height: 1.25; }
+.bill-row { min-height: 64px; width: 100%; display: flex; gap: 16px; justify-content: space-between; align-items: center; text-align: left; color: #0f2747; border: 2px solid #d5dae3; border-radius: 12px; padding: 12px 16px; }
+.bill-row > span:first-child { display: grid; overflow-wrap: anywhere; }
+.bill-row:hover, .bill-row:focus-visible { background: #eef2f8; border-color: #0f2747; }
+.bill-row-action, .bill-retry { font-weight: 700; }
+.bill-retry { text-decoration: underline; }
+.bill-terms { white-space: pre-line; }
+.bill-panel summary { cursor: pointer; font-weight: 700; min-height: 48px; padding-block: 8px; }
+.bill-sign { display: grid; gap: 14px; justify-items: start; }
+.bill-sign > label { width: min(100%, 580px); }
+.bill-check { display: flex; gap: 12px; align-items: center; min-height: 48px; cursor: pointer; font-weight: 650; }
+.bill-check input { width: 24px; height: 24px; flex-shrink: 0; accent-color: #0f2747; }
+.bill-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.patient-bill button { white-space: normal; overflow-wrap: anywhere; }
+.patient-bill :focus-visible { outline: 3px solid #0f2747; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .bill-summary { grid-template-columns: 1fr; gap: 8px; }
+  .bill-row { align-items: flex-start; flex-direction: column; gap: 4px; }
+  .bill-actions > button, .bill-sign > button { width: 100%; }
+}
+
+.patient-report-directory { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; flex: 1; min-height: 0; overflow: auto; }
+.report-directory-column { min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 4px; }
+.report-directory-column h2 { display: flex; gap: 8px; align-items: center; min-height: 60px; font-size: 20px; font-weight: 700; color: #0f2747; }
+.report-directory-column h2 svg { flex-shrink: 0; }
+.report-directory-column time { display: block; font-size: 14px; }
+.report-directory-column { min-height: 0; }
+.report-directory-column .report-view-button { flex-shrink: 0; min-height: 48px; min-width: 64px; margin-left: auto; padding: 6px 14px; border: 2px solid #0f2747; border-radius: 10px; background: white; color: #0f2747; font-weight: 700; }
+.report-directory-column .report-view-button:hover { background: #0f2747; color: white; }
+.report-directory-column .report-view-button:focus-visible { outline: 3px solid #0f2747; outline-offset: 2px; }
+@media (min-width: 701px) {
+  .patient-report-directory { grid-template-rows: minmax(220px, 1fr); }
+}
+.patient-paper-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.patient-paper-tools button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #b2bfd0; border-radius: 8px; padding: 8px 12px; color: #0f2747; }
+.patient-paper-tools button:disabled { opacity: .45; }
+.patient-paper-stage { flex: 1; min-height: 0; overflow: auto; background: #e8ecf1; padding: 16px; }
+.patient-paper-stage article { margin: auto; width: min(100%, 8.5in); min-height: 10in; padding: clamp(20px,4vw,56px); background: white; box-shadow: 0 2px 8px #101f3522; color: #172a40; }
+.patient-paper-stage header { padding-bottom: 16px; border-bottom: 2px solid #173658; }
+.patient-paper-stage h1 { font-size: 26px; font-weight: 700; }
+.patient-paper-stage table { width: 100%; margin-top: 18px; border-collapse: collapse; text-align: left; }
+.patient-paper-stage td, .patient-paper-stage th { padding: 8px; border-bottom: 1px solid #d4dce6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.patient-paper-stage th { background: #edf1f6; }
+@media (max-width: 700px) {
+  .patient-report-directory { grid-template-columns: 1fr; grid-auto-rows: max-content; }
+  .report-directory-column .viewport-pages { flex: none; height: min(56dvh, var(--report-list-height)); }
+  .report-directory-column h2 { min-height: 44px; }
+}
+.patient-sent-view .portal-report-toolbar { flex-wrap: wrap; }
+.patient-sent-view .portal-report-view { overflow-y: auto; }
+.patient-sent-view .letter-preview-stage { display: block; min-height: 150px; overflow: auto; padding: 16px; }
+.patient-sent-view .letter-preview { container-type: normal; height: auto; min-height: 10in; width: min(100%, 8.5in); margin: auto; padding: clamp(18px,4vw,48px); }
+.patient-sent-view .letter-preview h2 { font-size: 26px; }
+.patient-sent-view .letter-preview > p, .patient-sent-view .letter-lines p { font-size: 16px; }
+.patient-sent-view .letter-preview .letter-brand { font-size: 20px; }
+.patient-sent-view .letter-preview small { font-size: 14px; }
+.patient-findings-view .letter-preview { aspect-ratio: auto; }
+.patient-findings-view .letter-lines { flex: none; overflow: visible; overflow-wrap: anywhere; }
+.patient-findings-view .letter-preview small { margin-top: auto; }
+.findings-report-row { flex-wrap: wrap; }
+.findings-report-row > span { flex: 1 1 9rem; min-width: 0; }
+.findings-review-status { display: block; font-size: 0.875rem; font-weight: 650; overflow-wrap: anywhere; }
+.findings-acknowledgement, .findings-receipt { flex: none; border-top: 1px solid #d5dae3; padding: 12px 2px 4px; }
+.findings-acknowledgement { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 20px; }
+.findings-review-check { display: flex; flex-direction: row; align-items: center; gap: 10px; min-height: 48px; cursor: pointer; }
+.findings-review-check input { flex: none; width: 21px; height: 21px; accent-color: #0f2747; }
+.findings-signature { display: grid; gap: 4px; font-weight: 600; flex: 1 1 12rem; max-width: 20rem; min-width: 0; }
+.findings-signature input, .findings-signature select { width: 100%; min-height: 48px; border: 1px solid #b2bfd0; border-radius: 8px; padding: 8px 12px; background: white; font: inherit; font-weight: 400; }
+.payment-term-check { flex-basis: 100%; }
+.findings-open-agreement { align-self: flex-start; }
+.findings-receipt { display: flex; align-items: center; gap: 8px; color: #14532d; overflow-wrap: anywhere; }
+.findings-receipt svg { flex: none; }
+@media (max-width: 600px) {
+  .patient-findings-view .portal-report-toolbar h1 { flex: 1 1 calc(100% - 8rem); min-width: 0; overflow-wrap: anywhere; }
+  .patient-findings-view .letter-preview-stage { max-height: 55dvh; }
+  .findings-acknowledgement { flex-flow: column nowrap; align-items: stretch; gap: 8px; }
+  .payment-term-check { flex-basis: auto; }
+  .findings-signature { flex: none; max-width: none; }
+}

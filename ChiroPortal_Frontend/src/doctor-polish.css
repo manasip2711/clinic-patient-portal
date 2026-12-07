@@ -1,0 +1,107 @@
+/* DOCTOR PORTAL – visual polish only (colours, shadows, rounding, hover).
+   It changes no layout sizes, so the no-scroll screens still fit.
+   Applies only to pages whose view starts with "doctor-".
+   To remove the new look: delete the import of this file in App.jsx. */
+
+.site-layout:has(.page-content[class*="view-doctor-"]) { background: #F3F6FA; }
+.site-layout:has(.page-content[class*="view-doctor-"]) .site-main { background: transparent; }
+
+/* ---- Sidebar ---- */
+.site-layout:has(.page-content[class*="view-doctor-"]) .navigation-caption { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; color: #6B7585; }
+.site-layout:has(.page-content[class*="view-doctor-"]) .navigation-link { transition: background .15s, color .15s; }
+.site-layout:has(.page-content[class*="view-doctor-"]) .navigation-link:hover { background: #E4EAF3; color: var(--navy-800); }
+.site-layout:has(.page-content[class*="view-doctor-"]) .navigation-link.is-active { background: var(--navy-800); box-shadow: 0 6px 16px rgba(15, 39, 71, .22); }
+
+/* ---- Headings and buttons ---- */
+.page-content[class*="view-doctor-"] .portal-heading h1,
+.page-content[class*="view-doctor-"] .patient-chart-heading h1 { letter-spacing: -.02em; color: var(--navy-900); }
+.page-content[class*="view-doctor-"] .eyebrow { display: inline-block; letter-spacing: .12em; font-weight: 700; }
+.page-content[class*="view-doctor-"] .btn-primary,
+.page-content[class*="view-doctor-"] .btn-navy { box-shadow: 0 6px 14px rgba(200, 16, 46, .18); transition: transform .12s, box-shadow .12s, filter .12s; }
+.page-content[class*="view-doctor-"] .btn-navy { box-shadow: 0 6px 14px rgba(15, 39, 71, .18); }
+.page-content[class*="view-doctor-"] .btn-primary:hover,
+.page-content[class*="view-doctor-"] .btn-navy:hover { transform: translateY(-1px); filter: brightness(1.05); }
+.page-content[class*="view-doctor-"] .btn-outline { background: white; border-color: #C9D2E0; transition: background .12s, border-color .12s; }
+.page-content[class*="view-doctor-"] .btn-outline:hover { background: #F3F6FA; border-color: var(--navy-800); }
+
+/* ---- Cards: white, soft shadow, no hard grey borders ---- */
+.page-content[class*="view-doctor-"] .metric-period,
+.page-content[class*="view-doctor-"] .schedule-table-space,
+.page-content[class*="view-doctor-"] .doctor-schedule-scroll,
+.page-content[class*="view-doctor-"] .portal-wizard,
+.page-content[class*="view-doctor-"] .doctor-attendance-confirm,
+.page-content[class*="view-doctor-"] .patient-search-row,
+.page-content[class*="view-doctor-"] .clinical-form-row,
+.page-content[class*="view-doctor-"] .doctor-report-row,
+.page-content[class*="view-doctor-"] .audio-visual {
+  border-color: transparent; background: white;
+  box-shadow: 0 1px 2px rgba(15, 39, 71, .06), 0 8px 24px rgba(15, 39, 71, .06);
+}
+.page-content[class*="view-doctor-"] .metric-period { border-radius: 20px; }
+.page-content[class*="view-doctor-"] .patient-search-row,
+.page-content[class*="view-doctor-"] .clinical-form-row,
+.page-content[class*="view-doctor-"] .doctor-report-row { transition: transform .12s, box-shadow .12s; }
+.page-content[class*="view-doctor-"] .patient-search-row:hover,
+.page-content[class*="view-doctor-"] .clinical-form-row:hover,
+.page-content[class*="view-doctor-"] .doctor-report-row:hover { transform: translateY(-1px); box-shadow: 0 2px 4px rgba(15, 39, 71, .08), 0 12px 28px rgba(15, 39, 71, .10); }
+.page-content[class*="view-doctor-"] .patient-initials { background: var(--navy-800); color: white; border-radius: 50%; }
+
+/* ---- Dashboard: "Today" stands out in navy; the other two stay light ---- */
+.page-content.view-doctor-dashboard .metric-period h2 { font-size: 20px; letter-spacing: -.01em; }
+.view-doctor-dashboard .metric-card { border: 0; background: #F3F6FA; border-radius: 14px; transition: transform .12s; }
+.view-doctor-dashboard .metric-card:hover { transform: translateY(-2px); }
+.view-doctor-dashboard .metric-card strong { font-variant-numeric: tabular-nums; letter-spacing: -.02em; font-weight: 800; }
+.view-doctor-dashboard .metric-card span { color: var(--text-2); font-weight: 600; }
+.view-doctor-dashboard .metric-card svg { color: var(--navy-800); }
+.view-doctor-dashboard .metric-signups svg { color: #2557A7; }
+.view-doctor-dashboard .metric-returningPatients svg { color: #6B3FA0; }
+.view-doctor-dashboard .metric-bookedAppointments svg { color: #B4520A; }
+.view-doctor-dashboard .metric-checkIns { background: #E7F4EC; }
+.view-doctor-dashboard .metric-checkIns svg { color: #1B6B3A; }
+
+.page-content.view-doctor-dashboard .period-today { background: var(--navy-800); box-shadow: 0 14px 32px rgba(15, 39, 71, .28); }
+.page-content.view-doctor-dashboard .period-today h2 { color: white; }
+.page-content.view-doctor-dashboard .period-today .metric-card { background: rgba(255, 255, 255, .08); }
+.page-content.view-doctor-dashboard .period-today .metric-card strong { color: white; }
+.page-content.view-doctor-dashboard .period-today .metric-card span { color: #C9D4E5; }
+.page-content.view-doctor-dashboard .period-today .metric-card svg { color: #9EC1FF; }
+.page-content.view-doctor-dashboard .period-today .metric-checkIns { background: rgba(110, 231, 160, .16); }
+.page-content.view-doctor-dashboard .period-today .metric-checkIns svg { color: #7EE2A8; }
+.view-doctor-dashboard .metric-note { font-size: 14px; }
+
+/* Icons get a soft round backing on taller screens (skipped on short ones so nothing scrolls) */
+@container page-space (min-height: 560px) {
+  .view-doctor-dashboard .metric-card svg { box-sizing: content-box; padding: 8px; border-radius: 12px; background: white; }
+  .page-content.view-doctor-dashboard .period-today .metric-card svg { background: rgba(255, 255, 255, .1); }
+}
+
+/* ---- Tables (schedule and patient list) ---- */
+.page-content[class*="view-doctor-"] .patient-table th,
+.view-doctor-patients .doctor-schedule-table th { background: #F3F6FA; color: #4A5568; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
+.page-content[class*="view-doctor-"] .patient-table tbody tr,
+.view-doctor-patients .doctor-schedule-table tbody tr { transition: background .12s; }
+.page-content[class*="view-doctor-"] .patient-table tbody tr:hover td,
+.view-doctor-patients .doctor-schedule-table tbody tr:hover td { background: #F7F9FC; }
+.view-doctor-patients .doctor-schedule-table td { border-bottom-color: #EEF1F6; }
+.view-doctor-patients .doctor-schedule-table a,
+.page-content[class*="view-doctor-"] .patient-table a { text-decoration-color: #9AA9C2; }
+
+/* ---- Status pills get a coloured dot ---- */
+.page-content[class*="view-doctor-"] .doctor-status { font-weight: 700; padding-inline: 10px; }
+.page-content[class*="view-doctor-"] .doctor-status::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.page-content[class*="view-doctor-"] .status-pill { font-weight: 700; }
+
+/* ---- Tabs on the patient chart: a neat segmented control ---- */
+.page-content[class*="view-doctor-"] .portal-tabs { background: #E6EBF3; border-radius: 12px; }
+.page-content[class*="view-doctor-"] .portal-tabs button { transition: background .12s, color .12s; }
+.page-content[class*="view-doctor-"] .portal-tabs button:hover:not([aria-selected=true]) { background: rgba(255, 255, 255, .7); }
+.page-content[class*="view-doctor-"] .portal-tabs button[aria-selected=true] { box-shadow: 0 4px 12px rgba(15, 39, 71, .2); }
+
+/* ---- Inputs: clear focus ring ---- */
+.page-content[class*="view-doctor-"] input:focus-visible,
+.page-content[class*="view-doctor-"] select:focus-visible,
+.page-content[class*="view-doctor-"] textarea:focus-visible { outline: none; border-color: var(--navy-800); box-shadow: 0 0 0 4px rgba(15, 39, 71, .14); }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-content[class*="view-doctor-"] * { transition: none !important; transform: none !important; }
+}
