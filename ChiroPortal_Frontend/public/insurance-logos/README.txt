@@ -15,4 +15,6 @@ Use only the official logo files each company provides to its in-network provide
 (usually on its provider website or in a "brand guidelines" / "network logo" kit).
 A wide logo on a transparent background, about 400 x 160 pixels, looks best.
 
-Portfolio version: no logo files are included, so every company shows its name.
+Portfolio version: logos are included for the sample companies that have one; the made-up
+companies (Example Health Plan, Sample Mutual Insurance) show their name instead.
+Company logos are trademarks of their owners and are shown only to illustrate the feature.

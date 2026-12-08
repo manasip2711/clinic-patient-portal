@@ -127,7 +127,7 @@ useLayoutEffect(() => {
       mainRef.current?.focus()
       if (mainRef.current) mainRef.current.scrollTop = 0
     }
-    document.title = (view === 'home' ? 'Dr. Jane Demo' : view.replaceAll('-', ' ')) + ' | Demo Chiropractic Chiro'
+    document.title = (view === 'home' ? 'Dr. Jane Demo' : view.replaceAll('-', ' ')) + ' | Demo Chiropractic Clinic'
   }, [view])
   useEffect(() => {
     if (!menuOpen) return
