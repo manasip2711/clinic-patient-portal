@@ -72,6 +72,6 @@ See `deploy/HOSTING_GUIDE.md` for hosting.
 ## Team
 
 - **Manasi Paranjape**: public website, sign-up and consent, insurance, health inventory and OPQRST, patient dashboard and booking, payment and deployment scripts
-- **Vivek Kumar Akula**: doctor portal: dashboard, check-in, visit chart, examination, diagnosis, treatment plan, report of findings, billing, SOAP notes and voice recorder
+-  doctor portal: dashboard, check-in, visit chart, examination, diagnosis, treatment plan, report of findings, billing, SOAP notes and voice recorder
 
 Built as a CSCI 6838 capstone project (Fall 2026).
