@@ -75,7 +75,8 @@ public static class DbSeeder
         //    InsurancePlans table (through SQL or an admin screen), not here.
         if (!await db.InsurancePlans.AnyAsync())
         {
-            string[
+            string[] accepted =
+            [
                 "Aetna",
                 "BlueCross BlueShield",
                 "Cigna",
