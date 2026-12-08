@@ -35,21 +35,37 @@ tests/                  Console test projects (diagnosis suggestions, SOAP notes
 
 ## Running it locally
 
-**Backend**
+**You need:** [.NET 10 SDK](https://dotnet.microsoft.com/download), [Node.js 20+](https://nodejs.org) and SQL Server (Express or Developer edition) running on your machine.
+
+**1. Backend settings.** Copy the example settings file:
 ```bash
 cd ChiroPortal_Backend/ChiroPortal_Backend
-cp .env.example .env          # then fill in your own values
-dotnet ef database update     # creates the database
+cp .env.example .env          # Windows Command Prompt: copy .env.example .env
+```
+Then open `.env` and change:
+- `JwtSecretKey`: any random text of at least 32 characters
+- `SeedAdminPassword` and `SeedDemoPatientPassword`: passwords for the demo logins
+- `DefaultConnection`: only if your SQL Server is not at `localhost` (for SQL Express use `Server=localhost\SQLEXPRESS;...`)
+
+E-mail, Acuity and speech settings are optional and can stay empty.
+
+**2. Backend.** In the same folder:
+```bash
+dotnet tool restore           # installs the EF Core command-line tool
+dotnet build
+dotnet ef database update     # creates the ChiroPortalDemo database
 dotnet run                    # API on http://localhost:5223
 ```
-With `EnableDbSeeder=true` and `SeedDemoData=true`, the first start creates the doctor login and 12 made-up demo patients.
+On the first start it creates the doctor login and 12 made-up demo patients.
 
-**Frontend**
+**3. Frontend.** In a second terminal:
 ```bash
 cd ChiroPortal_Frontend
 npm install
-npm run dev                   # http://localhost:3000
+npm run dev                   # open http://localhost:3000
 ```
+
+**4. Sign in.** Click **Sign in** at the top right. The doctor portal uses `admin@example.com` with the `SeedAdminPassword` you chose; the site opens the doctor dashboard for that account. Patients can sign up as new users, or sign in as a demo patient (for example `demo.rose.miller@example.com`) with `SeedDemoPatientPassword`.
 
 See `deploy/HOSTING_GUIDE.md` for hosting.
 
